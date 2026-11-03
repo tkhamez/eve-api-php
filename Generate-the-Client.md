@@ -7,7 +7,7 @@
 
 - Get the generator, check releases here https://github.com/OpenAPITools/openapi-generator/releases:
   ```shell
-  export GENERATOR_VERSION=7.25.0
+  export GENERATOR_VERSION=7.27.0
   wget https://repo1.maven.org/maven2/org/openapitools/openapi-generator-cli/$GENERATOR_VERSION/openapi-generator-cli-$GENERATOR_VERSION.jar
   ```
 
@@ -38,14 +38,9 @@
   java -jar openapi-generator-cli-$GENERATOR_VERSION.jar generate -i openapi.yaml -g php -c openapi-config.json
   ```
 
-- Add the directories `lib` and `docs`:
+- Revert changes in `.gitignore`:
   ```shell
-  git add lib docs
-  ```
-
-- Revert changes in `.gitignore` and `git_push.sh`:
-  ```shell
-  git checkout .gitignore git_push.sh
+  git checkout .gitignore
   ```
 
 - Check `composer.json`, usually all changes can be reverted.
