@@ -15,6 +15,11 @@ For generator library changes see https://github.com/OpenAPITools/openapi-genera
 
 ## Notable changes
 
+### 16.20261119.0
+
+- Many endpoints under `/universe` have been removed, the replacement is the new SDE, see
+  https://developers.eveonline.com/blog/the-sde-over-http-static-data-dynamically
+
 ### 15.20260818.0
 
 - Some models have been renamed, deleted and added.

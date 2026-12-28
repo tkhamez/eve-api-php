@@ -32,7 +32,7 @@ To install the bindings via [Composer](https://getcomposer.org/), add the follow
 ```json
 {
   "require": {
-    "tkhamez/eve-api": "^15"
+    "tkhamez/eve-api": "^16"
   }
 }
 ```
@@ -72,7 +72,7 @@ $access_list_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the Acces
 $character_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the character
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
-$x_compatibility_date = '2026-08-18'; // string | The compatibility date for the request.
+$x_compatibility_date = '2026-11-19'; // string | The compatibility date for the request.
 $x_tenant = ; // string | The tenant ID for the request.
 $if_modified_since = 'if_modified_since_example'; // string | The date the resource was last modified. A 304 will be returned if the resource has not been modified since this date.
 
@@ -265,7 +265,6 @@ Class | Method | HTTP request | Description
 *PlanetaryInteractionApi* | [**getCharactersCharacterIdPlanets**](docs/Api/PlanetaryInteractionApi.md#getcharacterscharacteridplanets) | **GET** /characters/{character_id}/planets | Get colonies
 *PlanetaryInteractionApi* | [**getCharactersCharacterIdPlanetsPlanetId**](docs/Api/PlanetaryInteractionApi.md#getcharacterscharacteridplanetsplanetid) | **GET** /characters/{character_id}/planets/{planet_id} | Get colony layout
 *PlanetaryInteractionApi* | [**getCorporationsCorporationIdCustomsOffices**](docs/Api/PlanetaryInteractionApi.md#getcorporationscorporationidcustomsoffices) | **GET** /corporations/{corporation_id}/customs_offices | List corporation customs offices
-*PlanetaryInteractionApi* | [**getUniverseSchematicsSchematicId**](docs/Api/PlanetaryInteractionApi.md#getuniverseschematicsschematicid) | **GET** /universe/schematics/{schematic_id} | Get schematic information
 *RoutesApi* | [**postRoute**](docs/Api/RoutesApi.md#postroute) | **POST** /route/{origin_system_id}/{destination_system_id} | Get route between two systems
 *SearchApi* | [**getCharactersCharacterIdSearch**](docs/Api/SearchApi.md#getcharacterscharacteridsearch) | **GET** /characters/{character_id}/search | Search on a string
 *SkillsApi* | [**getCharactersCharacterIdAttributes**](docs/Api/SkillsApi.md#getcharacterscharacteridattributes) | **GET** /characters/{character_id}/attributes | Get character attributes
@@ -280,34 +279,10 @@ Class | Method | HTTP request | Description
 *StructuresApi* | [**getCorporationsStructuresSkyhooksListing**](docs/Api/StructuresApi.md#getcorporationsstructuresskyhookslisting) | **GET** /corporations/{corporation_id}/structures/skyhooks | List Skyhooks
 *StructuresApi* | [**getCorporationsStructuresSovereigntyHubsDetail**](docs/Api/StructuresApi.md#getcorporationsstructuressovereigntyhubsdetail) | **GET** /corporations/{corporation_id}/structures/sovereignty-hubs/{sovereignty_hub_id} | Get Sovereignty Hub details
 *StructuresApi* | [**getCorporationsStructuresSovereigntyHubsListing**](docs/Api/StructuresApi.md#getcorporationsstructuressovereigntyhubslisting) | **GET** /corporations/{corporation_id}/structures/sovereignty-hubs | List Sovereignty Hubs
-*UniverseApi* | [**getUniverseAncestries**](docs/Api/UniverseApi.md#getuniverseancestries) | **GET** /universe/ancestries | Get ancestries
-*UniverseApi* | [**getUniverseAsteroidBeltsAsteroidBeltId**](docs/Api/UniverseApi.md#getuniverseasteroidbeltsasteroidbeltid) | **GET** /universe/asteroid_belts/{asteroid_belt_id} | Get asteroid belt information
-*UniverseApi* | [**getUniverseBloodlines**](docs/Api/UniverseApi.md#getuniversebloodlines) | **GET** /universe/bloodlines | Get bloodlines
-*UniverseApi* | [**getUniverseCategories**](docs/Api/UniverseApi.md#getuniversecategories) | **GET** /universe/categories | Get item categories
-*UniverseApi* | [**getUniverseCategoriesCategoryId**](docs/Api/UniverseApi.md#getuniversecategoriescategoryid) | **GET** /universe/categories/{category_id} | Get item category information
-*UniverseApi* | [**getUniverseConstellations**](docs/Api/UniverseApi.md#getuniverseconstellations) | **GET** /universe/constellations | Get constellations
-*UniverseApi* | [**getUniverseConstellationsConstellationId**](docs/Api/UniverseApi.md#getuniverseconstellationsconstellationid) | **GET** /universe/constellations/{constellation_id} | Get constellation information
-*UniverseApi* | [**getUniverseFactions**](docs/Api/UniverseApi.md#getuniversefactions) | **GET** /universe/factions | Get factions
-*UniverseApi* | [**getUniverseGraphics**](docs/Api/UniverseApi.md#getuniversegraphics) | **GET** /universe/graphics | Get graphics
-*UniverseApi* | [**getUniverseGraphicsGraphicId**](docs/Api/UniverseApi.md#getuniversegraphicsgraphicid) | **GET** /universe/graphics/{graphic_id} | Get graphic information
-*UniverseApi* | [**getUniverseGroups**](docs/Api/UniverseApi.md#getuniversegroups) | **GET** /universe/groups | Get item groups
-*UniverseApi* | [**getUniverseGroupsGroupId**](docs/Api/UniverseApi.md#getuniversegroupsgroupid) | **GET** /universe/groups/{group_id} | Get item group information
-*UniverseApi* | [**getUniverseMoonsMoonId**](docs/Api/UniverseApi.md#getuniversemoonsmoonid) | **GET** /universe/moons/{moon_id} | Get moon information
-*UniverseApi* | [**getUniversePlanetsPlanetId**](docs/Api/UniverseApi.md#getuniverseplanetsplanetid) | **GET** /universe/planets/{planet_id} | Get planet information
-*UniverseApi* | [**getUniverseRaces**](docs/Api/UniverseApi.md#getuniverseraces) | **GET** /universe/races | Get character races
-*UniverseApi* | [**getUniverseRegions**](docs/Api/UniverseApi.md#getuniverseregions) | **GET** /universe/regions | Get regions
-*UniverseApi* | [**getUniverseRegionsRegionId**](docs/Api/UniverseApi.md#getuniverseregionsregionid) | **GET** /universe/regions/{region_id} | Get region information
-*UniverseApi* | [**getUniverseStargatesStargateId**](docs/Api/UniverseApi.md#getuniversestargatesstargateid) | **GET** /universe/stargates/{stargate_id} | Get stargate information
-*UniverseApi* | [**getUniverseStarsStarId**](docs/Api/UniverseApi.md#getuniversestarsstarid) | **GET** /universe/stars/{star_id} | Get star information
-*UniverseApi* | [**getUniverseStationsStationId**](docs/Api/UniverseApi.md#getuniversestationsstationid) | **GET** /universe/stations/{station_id} | Get station information
 *UniverseApi* | [**getUniverseStructures**](docs/Api/UniverseApi.md#getuniversestructures) | **GET** /universe/structures | List all public structures
 *UniverseApi* | [**getUniverseStructuresStructureId**](docs/Api/UniverseApi.md#getuniversestructuresstructureid) | **GET** /universe/structures/{structure_id} | Get structure information
 *UniverseApi* | [**getUniverseSystemJumps**](docs/Api/UniverseApi.md#getuniversesystemjumps) | **GET** /universe/system_jumps | Get system jumps
 *UniverseApi* | [**getUniverseSystemKills**](docs/Api/UniverseApi.md#getuniversesystemkills) | **GET** /universe/system_kills | Get system kills
-*UniverseApi* | [**getUniverseSystems**](docs/Api/UniverseApi.md#getuniversesystems) | **GET** /universe/systems | Get solar systems
-*UniverseApi* | [**getUniverseSystemsSystemId**](docs/Api/UniverseApi.md#getuniversesystemssystemid) | **GET** /universe/systems/{system_id} | Get solar system information
-*UniverseApi* | [**getUniverseTypes**](docs/Api/UniverseApi.md#getuniversetypes) | **GET** /universe/types | Get types
-*UniverseApi* | [**getUniverseTypesTypeId**](docs/Api/UniverseApi.md#getuniversetypestypeid) | **GET** /universe/types/{type_id} | Get type information
 *UniverseApi* | [**postUniverseIds**](docs/Api/UniverseApi.md#postuniverseids) | **POST** /universe/ids | Bulk names to IDs
 *UniverseApi* | [**postUniverseNames**](docs/Api/UniverseApi.md#postuniversenames) | **POST** /universe/names | Get names and categories for a set of IDs
 *UserInterfaceApi* | [**postUiAutopilotWaypoint**](docs/Api/UserInterfaceApi.md#postuiautopilotwaypoint) | **POST** /ui/autopilot/waypoint | Set Autopilot Waypoint
@@ -729,14 +704,6 @@ Class | Method | HTTP request | Description
 - [Transit](docs/Model/Transit.md)
 - [TypeId](docs/Model/TypeId.md)
 - [Unclaimed](docs/Model/Unclaimed.md)
-- [UniverseAncestriesGetInner](docs/Model/UniverseAncestriesGetInner.md)
-- [UniverseAsteroidBeltsAsteroidBeltIdGet](docs/Model/UniverseAsteroidBeltsAsteroidBeltIdGet.md)
-- [UniverseBloodlinesGetInner](docs/Model/UniverseBloodlinesGetInner.md)
-- [UniverseCategoriesCategoryIdGet](docs/Model/UniverseCategoriesCategoryIdGet.md)
-- [UniverseConstellationsConstellationIdGet](docs/Model/UniverseConstellationsConstellationIdGet.md)
-- [UniverseFactionsGetInner](docs/Model/UniverseFactionsGetInner.md)
-- [UniverseGraphicsGraphicIdGet](docs/Model/UniverseGraphicsGraphicIdGet.md)
-- [UniverseGroupsGroupIdGet](docs/Model/UniverseGroupsGroupIdGet.md)
 - [UniverseIdsPost](docs/Model/UniverseIdsPost.md)
 - [UniverseIdsPostAgentsInner](docs/Model/UniverseIdsPostAgentsInner.md)
 - [UniverseIdsPostAlliancesInner](docs/Model/UniverseIdsPostAlliancesInner.md)
@@ -748,23 +715,11 @@ Class | Method | HTTP request | Description
 - [UniverseIdsPostRegionsInner](docs/Model/UniverseIdsPostRegionsInner.md)
 - [UniverseIdsPostStationsInner](docs/Model/UniverseIdsPostStationsInner.md)
 - [UniverseIdsPostSystemsInner](docs/Model/UniverseIdsPostSystemsInner.md)
-- [UniverseMoonsMoonIdGet](docs/Model/UniverseMoonsMoonIdGet.md)
 - [UniverseNamesPostInner](docs/Model/UniverseNamesPostInner.md)
-- [UniversePlanetsPlanetIdGet](docs/Model/UniversePlanetsPlanetIdGet.md)
-- [UniverseRacesGetInner](docs/Model/UniverseRacesGetInner.md)
-- [UniverseRegionsRegionIdGet](docs/Model/UniverseRegionsRegionIdGet.md)
-- [UniverseSchematicsSchematicIdGet](docs/Model/UniverseSchematicsSchematicIdGet.md)
-- [UniverseStargatesStargateIdGet](docs/Model/UniverseStargatesStargateIdGet.md)
-- [UniverseStargatesStargateIdGetDestination](docs/Model/UniverseStargatesStargateIdGetDestination.md)
-- [UniverseStarsStarIdGet](docs/Model/UniverseStarsStarIdGet.md)
-- [UniverseStationsStationIdGet](docs/Model/UniverseStationsStationIdGet.md)
 - [UniverseStructuresStructureIdGet](docs/Model/UniverseStructuresStructureIdGet.md)
 - [UniverseStructuresStructureIdGetPosition](docs/Model/UniverseStructuresStructureIdGetPosition.md)
 - [UniverseSystemJumpsGetInner](docs/Model/UniverseSystemJumpsGetInner.md)
 - [UniverseSystemKillsGetInner](docs/Model/UniverseSystemKillsGetInner.md)
-- [UniverseSystemsSystemIdGet](docs/Model/UniverseSystemsSystemIdGet.md)
-- [UniverseSystemsSystemIdGetPlanetsInner](docs/Model/UniverseSystemsSystemIdGetPlanetsInner.md)
-- [UniverseTypesTypeIdGet](docs/Model/UniverseTypesTypeIdGet.md)
 - [Unknown](docs/Model/Unknown.md)
 - [Unlimited](docs/Model/Unlimited.md)
 - [WarsWarIdGet](docs/Model/WarsWarIdGet.md)
@@ -871,6 +826,6 @@ vendor/bin/phpunit
 
 This PHP package is automatically generated by the [OpenAPI Generator](https://openapi-generator.tech) project:
 
-- API version: `2026-08-18`
+- API version: `2026-11-19`
     - Generator version: `7.29.0`
 - Build package: `org.openapitools.codegen.languages.PhpClientCodegen`

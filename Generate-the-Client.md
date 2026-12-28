@@ -50,6 +50,8 @@
 - In `README.md`, undo all changes above `### Manual Installation` and increase the version for
   `tkhamez/eve-api`.
 
+- Update `CHANGELOG.md` if necessary.
+
 - Commit the client:
   ```shell
   git add .
