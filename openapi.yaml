@@ -2832,6 +2832,7 @@ components:
               - bounty_surcharge
               - brokers_fee
               - campaign_objective_isk_reward
+              - campaign_objective_isk_reward_tax
               - clone_activation
               - clone_transfer
               - contraband_fine
@@ -3097,8 +3098,8 @@ components:
           description: Whether this SKINR is activated
           type: boolean
         skinr_id:
+          $ref: "#/components/schemas/SkinrID"
           description: SKINR identifier
-          type: string
         unactivated:
           description: Number of unactivated copies of this SKINR
           examples:
@@ -3452,8 +3453,8 @@ components:
           $ref: "#/components/schemas/CharacterID"
           description: Character that posted the listing
         skinr_id:
+          $ref: "#/components/schemas/SkinrID"
           description: SKINR license identifier
-          type: string
         state:
           description: Lifecycle state of the listing
           enum:
@@ -6945,6 +6946,7 @@ components:
               - bounty_surcharge
               - brokers_fee
               - campaign_objective_isk_reward
+              - campaign_objective_isk_reward_tax
               - clone_activation
               - clone_transfer
               - contraband_fine
@@ -8980,8 +8982,8 @@ components:
           $ref: "#/components/schemas/CharacterID"
           description: SKINR creator character ID
         id:
+          $ref: "#/components/schemas/SkinrID"
           description: SKINR ID
-          type: string
         layout:
           $ref: "#/components/schemas/CosmeticsSkinrLayout"
           description: SKINR layout
@@ -11502,8 +11504,8 @@ components:
           $ref: "#/components/schemas/CharacterID"
           description: Character that posted the listing
         skinr_id:
+          $ref: "#/components/schemas/SkinrID"
           description: SKINR license identifier
-          type: string
         state:
           description: Lifecycle state of the listing
           enum:
@@ -11610,6 +11612,10 @@ components:
       format: int64
       type: integer
       x-common-model: "true"
+    SkinrID:
+      examples:
+        - 00cbd91c168563120464ebe2eef0afadbe9c997774d353a9d3d6d78beb01b8c5
+      type: string
     SkyhooksRaidable:
       properties:
         skyhooks:
@@ -13187,7 +13193,7 @@ info:
     name: EVE Developer License
     url: https://developers.eveonline.com/license-agreement
   termsOfService: https://support.eveonline.com/hc/en-us/articles/8414770561948-EVE-Online-Terms-of-Service
-  title: EVE SKINR Ingenuity (ESI) - tranquility
+  title: EVE Static Information (ESI) - tranquility
   version: "2026-08-18"
 openapi: 3.1.0
 paths:
@@ -21302,8 +21308,8 @@ paths:
           name: skinr_id
           required: true
           schema:
+            $ref: "#/components/schemas/SkinrID"
             description: SKINR identifier
-            type: string
         - $ref: "#/components/parameters/AcceptLanguage"
         - $ref: "#/components/parameters/IfNoneMatch"
         - $ref: "#/components/parameters/CompatibilityDate"
