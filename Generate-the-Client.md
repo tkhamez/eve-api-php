@@ -47,7 +47,7 @@
 
 - In `.openapi-generator/FILES`, delete all new lines that begin with `test/`.
 
-- In `README.md`, undo all changes above `### Manual Installation` and increase the version for
+- In `README.md`, undo all changes above `### Getting Started` and increase the version for
   `tkhamez/eve-api`.
 
 - Update `CHANGELOG.md` if necessary.

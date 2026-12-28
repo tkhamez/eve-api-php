@@ -27,25 +27,10 @@ PHP 8.1 and later.
 
 ### Composer
 
-To install the bindings via [Composer](https://getcomposer.org/), add the following to `composer.json`:
+To install the bindings via [Composer](https://getcomposer.org/), execute in your project:
 
-```json
-{
-  "require": {
-    "tkhamez/eve-api": "^16"
-  }
-}
-```
-
-Then run `composer install`
-
-### Manual Installation
-
-Download the files and include `autoload.php`:
-
-```php
-<?php
-require_once('/path/to/OpenAPIClient-php/vendor/autoload.php');
+```shell
+composer require tkhamez/eve-api
 ```
 
 ## Getting Started
