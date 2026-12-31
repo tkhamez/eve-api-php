@@ -1,6 +1,4 @@
 .gitignore
-.php-cs-fixer.dist.php
-.travis.yml
 README.md
 composer.json
 docs/Api/AccessListApi.md
@@ -466,7 +464,6 @@ docs/Model/WarsWarIdGet.md
 docs/Model/WarsWarIdGetAggressor.md
 docs/Model/WarsWarIdGetAlliesInner.md
 docs/Model/WarsWarIdGetDefender.md
-git_push.sh
 lib/Api/AccessListApi.php
 lib/Api/ActivitiesApi.php
 lib/Api/AllianceApi.php
@@ -936,4 +933,3 @@ lib/Model/WarsWarIdGetAggressor.php
 lib/Model/WarsWarIdGetAlliesInner.php
 lib/Model/WarsWarIdGetDefender.php
 lib/ObjectSerializer.php
-phpunit.xml.dist

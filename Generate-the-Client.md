@@ -41,7 +41,8 @@
 
 - Generate the client:
   ```shell
-  java -jar $GENERATOR_FILE generate -i openapi.yaml -g php -c openapi-config.json
+  java -jar $GENERATOR_FILE generate -i openapi.yaml -g php -c openapi-config.json \
+    --global-property apiTests=false,modelTests=false
   ```
 
 - Revert changes in `.gitignore`:
@@ -50,8 +51,6 @@
   ```
 
 - Check `composer.json`, usually all changes can be reverted.
-
-- In `.openapi-generator/FILES`, delete all new lines that begin with `test/`.
 
 - In `README.md`, undo all changes above `## Getting Started` and increase the version for
   `tkhamez/eve-api`.
