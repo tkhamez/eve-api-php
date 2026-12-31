@@ -46,10 +46,11 @@ components:
       description: The compatibility date for the request.
       in: header
       name: X-Compatibility-Date
+      required: true
       schema:
-        default: "2026-11-19"
         enum:
           - "2026-11-19"
+        format: date
         type: string
     IfModifiedSince:
       description: The date the resource was last modified. A 304 will be returned if the resource has not been modified since this date.
@@ -73,14 +74,12 @@ components:
         type: string
   schemas:
     AccessListID:
-      examples:
-        - 1
+      example: 1
       format: int64
       type: integer
       x-common-model: "true"
     AllianceID:
-      examples:
-        - 99000001
+      example: 99000001
       format: int64
       type: integer
       x-common-model: "true"
@@ -177,26 +176,22 @@ components:
       type: array
       uniqueItems: true
     ArchetypeID:
-      examples:
-        - 33
+      example: 33
       format: int64
       type: integer
       x-common-model: "true"
     AttributeID:
-      examples:
-        - 209
+      example: 209
       format: int64
       type: integer
       x-common-model: "true"
     BloodlineID:
-      examples:
-        - 1
+      example: 1
       format: int64
       type: integer
       x-common-model: "true"
     CharacterID:
-      examples:
-        - 90000001
+      example: 90000001
       format: int64
       type: integer
       x-common-model: "true"
@@ -3058,8 +3053,7 @@ components:
       properties:
         component_id:
           description: ID of the component (see SDE for details)
-          examples:
-            - 67890
+          example: 67890
           format: int64
           type: integer
         runs:
@@ -3102,8 +3096,7 @@ components:
           description: SKINR identifier
         unactivated:
           description: Number of unactivated copies of this SKINR
-          examples:
-            - 3
+          example: 3
           format: int64
           type: integer
       required:
@@ -3115,8 +3108,7 @@ components:
       properties:
         achievement_score:
           description: Character's achievement score
-          examples:
-            - 1234
+          example: 1234
           format: int64
           type: integer
         alliance_id:
@@ -3161,8 +3153,7 @@ components:
           description: Character's race ID
         security_status:
           description: Character's security status
-          examples:
-            - 5
+          example: 5
           format: double
           type: number
       required:
@@ -3188,14 +3179,12 @@ components:
       properties:
         contributed:
           description: Your contribution
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
         last_modified:
           description: Moment this information was last modified
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         state:
@@ -3205,8 +3194,7 @@ components:
             - Committed
             - Kicked
             - Resigned
-          examples:
-            - Committed
+          example: Committed
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -3239,8 +3227,7 @@ components:
           description: Operation's dungeon type ID
         expires:
           description: Moment the operation will expire
-          examples:
-            - "2026-02-23T12:00:00Z"
+          example: "2026-02-23T12:00:00Z"
           format: date-time
           type: string
         id:
@@ -3314,8 +3301,7 @@ components:
           description: Campaign's ID
         contributed:
           description: The character's cumulative contribution
-          examples:
-            - 10
+          example: 10
           format: int64
           type: integer
         id:
@@ -3323,13 +3309,11 @@ components:
           description: Objective's ID
         is_committed:
           description: Whether the character is currently committed to the objective
-          examples:
-            - true
+          example: true
           type: boolean
         last_modified:
           description: Moment this information was last modified
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
       required:
@@ -3346,8 +3330,7 @@ components:
           description: Campaign's ID
         contributed:
           description: The character's cumulative contribution
-          examples:
-            - 10
+          example: 10
           format: int64
           type: integer
         id:
@@ -3355,13 +3338,11 @@ components:
           description: Objective's ID
         is_committed:
           description: Whether the character is currently committed to the objective
-          examples:
-            - true
+          example: true
           type: boolean
         last_modified:
           description: Moment this information was last modified
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
       required:
@@ -3375,20 +3356,17 @@ components:
       properties:
         last_login:
           description: When the character last logged in
-          examples:
-            - "2017-01-02T03:04:05Z"
+          example: "2017-01-02T03:04:05Z"
           format: date-time
           type: string
         last_logout:
           description: When the character last logged out
-          examples:
-            - "2017-01-02T04:05:06Z"
+          example: "2017-01-02T04:05:06Z"
           format: date-time
           type: string
         logins:
           description: Total logins (all-time)
-          examples:
-            - 9001
+          example: 9001
           format: int64
           type: integer
         online:
@@ -3445,8 +3423,7 @@ components:
               type: object
         quantity:
           description: How many licenses remain in this listing
-          examples:
-            - 3
+          example: 3
           format: int64
           type: integer
         seller_id:
@@ -3661,8 +3638,7 @@ components:
       properties:
         amount:
           description: Anarchy's cumulative amount (0-100)
-          examples:
-            - 0
+          example: 0
           format: int64
           type: integer
         level:
@@ -3690,8 +3666,7 @@ components:
       properties:
         amount:
           description: Development's cumulative amount (0-100)
-          examples:
-            - 50
+          example: 50
           format: int64
           type: integer
         level:
@@ -3719,8 +3694,7 @@ components:
       properties:
         amount:
           description: Amount of infomorphs
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
       required:
@@ -3774,13 +3748,12 @@ components:
         - planet_id
       type: object
     CompatibilityDate:
-      examples:
-        - "2025-08-26"
+      example: "2025-08-26"
+      format: date
       type: string
       x-common-model: "true"
     ConstellationID:
-      examples:
-        - 20000001
+      example: 20000001
       format: int64
       type: integer
       x-common-model: "true"
@@ -4011,8 +3984,7 @@ components:
         type: object
       type: array
     CorporationID:
-      examples:
-        - 98777771
+      example: 98777771
       format: int64
       type: integer
       x-common-model: "true"
@@ -7195,8 +7167,7 @@ components:
           description: Corporation's home station ID
         member_count:
           description: Corporation's member count
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
         name:
@@ -7207,8 +7178,7 @@ components:
           description: Corporation's palette colors (Player-owned corporation only)
         shares:
           description: Corporation's shares
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         state:
@@ -7272,14 +7242,12 @@ components:
       properties:
         isk:
           description: ISK tax rate (0.0% - 100.0%)
-          examples:
-            - 10
+          example: 10
           format: double
           type: number
         loyalty_point:
           description: Loyalty point tax rate (0.0% - 100.0%)
-          examples:
-            - 5.6
+          example: 5.6
           format: double
           type: number
       required:
@@ -7314,8 +7282,7 @@ components:
       properties:
         contributed:
           description: Participant's contributed progress
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
         id:
@@ -7323,8 +7290,7 @@ components:
           description: Participant's character ID
         name:
           description: Participant's name
-          examples:
-            - Participant Name
+          example: Participant Name
           type: string
         state:
           description: Participant's state
@@ -7333,8 +7299,7 @@ components:
             - Committed
             - Kicked
             - Resigned
-          examples:
-            - Committed
+          example: Committed
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -7356,14 +7321,12 @@ components:
       properties:
         contributed:
           description: Your contribution
-          examples:
-            - 10
+          example: 10
           format: int64
           type: integer
         last_modified:
           description: Moment this information was last modified
-          examples:
-            - "2025-08-26T00:00:00Z"
+          example: "2025-08-26T00:00:00Z"
           format: date-time
           type: string
       required:
@@ -7385,8 +7348,7 @@ components:
       properties:
         contributed:
           description: Contributor's contributed progress
-          examples:
-            - 10
+          example: 10
           format: int64
           type: integer
         id:
@@ -7394,8 +7356,7 @@ components:
           description: Contributor's character ID
         name:
           description: Contributor's name
-          examples:
-            - Contributor Name
+          example: Contributor Name
           type: string
       required:
         - id
@@ -7523,14 +7484,12 @@ components:
           description: Project's ID
         last_modified:
           description: Moment this project was last modified. Project contributions also count as a modification
-          examples:
-            - "2025-06-01T00:00:00Z"
+          example: "2025-06-01T00:00:00Z"
           format: date-time
           type: string
         name:
           description: Project's name
-          examples:
-            - Project Name
+          example: Project Name
           type: string
         progress:
           $ref: "#/components/schemas/CorporationsProjectsDetailProgress"
@@ -7547,8 +7506,7 @@ components:
             - Completed
             - Expired
             - Deleted
-          examples:
-            - Active
+          example: Active
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -8342,12 +8300,10 @@ components:
       properties:
         data:
           description: JSON-encoded configuration
-          examples:
-            - {}
+          example: {}
         type:
           description: Configuration type
-          examples:
-            - projectType
+          example: projectType
           type: string
       required:
         - data
@@ -8357,26 +8313,22 @@ components:
       properties:
         participation_limit:
           description: Limit on the contribution of the individual participant
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         reward_per_contribution:
           description: ISK reward per contribution
-          examples:
-            - 123.5
+          example: 123.5
           format: double
           type: number
         submission_limit:
           description: Limit on amount of contribution per submission
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
         submission_multiplier:
           description: Multiplier towards progress per contribution
-          examples:
-            - 1.5
+          example: 1.5
           format: double
           type: number
       type: object
@@ -8387,8 +8339,7 @@ components:
           description: Creator's character ID
         name:
           description: Creator's name
-          examples:
-            - Creator Name
+          example: Creator Name
           type: string
       required:
         - id
@@ -8404,8 +8355,7 @@ components:
             - Industrialist
             - Enforcer
             - Soldier of Fortune
-          examples:
-            - Explorer
+          example: Explorer
           type: string
           x-enum-descriptions:
             - An unspecified career
@@ -8415,25 +8365,21 @@ components:
             - Soldier of Fortune career
         created:
           description: Moment this project was created
-          examples:
-            - "2025-06-01T00:00:00Z"
+          example: "2025-06-01T00:00:00Z"
           format: date-time
           type: string
         description:
           description: Description
-          examples:
-            - Project Description
+          example: Project Description
           type: string
         expires:
           description: Moment this project expires
-          examples:
-            - "2025-06-01T00:01:00Z"
+          example: "2025-06-01T00:01:00Z"
           format: date-time
           type: string
         finished:
           description: Moment this project transitioned to a non-active state.
-          examples:
-            - "2025-06-01T00:00:00Z"
+          example: "2025-06-01T00:00:00Z"
           format: date-time
           type: string
       required:
@@ -8445,14 +8391,12 @@ components:
       properties:
         current:
           description: Current progress
-          examples:
-            - 50
+          example: 50
           format: int64
           type: integer
         desired:
           description: Desired progress
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
       required:
@@ -8466,14 +8410,12 @@ components:
           description: Project's ID
         last_modified:
           description: Moment this project was last modified. Project contributions also count as a modification
-          examples:
-            - "2025-06-01T00:00:00Z"
+          example: "2025-06-01T00:00:00Z"
           format: date-time
           type: string
         name:
           description: Project's name
-          examples:
-            - Project Name
+          example: Project Name
           type: string
         progress:
           $ref: "#/components/schemas/CorporationsProjectsDetailProgress"
@@ -8490,8 +8432,7 @@ components:
             - Completed
             - Expired
             - Deleted
-          examples:
-            - Active
+          example: Active
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -8511,14 +8452,12 @@ components:
       properties:
         initial:
           description: Original amount of ISK that was reserved for this project
-          examples:
-            - 12345.5
+          example: 12345.5
           format: double
           type: number
         remaining:
           description: Remaining ISK to be awarded
-          examples:
-            - 5432.1
+          example: 5432.1
           format: double
           type: number
       required:
@@ -8541,8 +8480,7 @@ components:
       properties:
         effective_workforce:
           description: Skyhook's effective workforce; this can differ from the Skyhook's normal workforce due to the influence of an attached Mercenary Den
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         id:
@@ -8592,14 +8530,12 @@ components:
       properties:
         last_cycle:
           description: Moment the 'SecureStock'/'UnsecuredStock' value had its last cycle; use SDE to calculate the current values
-          examples:
-            - "2026-02-23T12:00:00Z"
+          example: "2026-02-23T12:00:00Z"
           format: date-time
           type: string
         secured_stock:
           description: Secured stock of the reagent at the time of 'last_cycle'
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         type_id:
@@ -8607,8 +8543,7 @@ components:
           description: Reagent's type ID
         unsecured_stock:
           description: Unsecured stock of the reagent at the time of 'last_cycle'
-          examples:
-            - 300
+          example: 300
           format: int64
           type: integer
       required:
@@ -8621,8 +8556,7 @@ components:
       properties:
         end:
           description: The time when the reinforcement timer will end
-          examples:
-            - "2026-02-23T16:00:00Z"
+          example: "2026-02-23T16:00:00Z"
           format: date-time
           type: string
       required:
@@ -8632,14 +8566,12 @@ components:
       properties:
         end:
           description: End time of the theft vulnerability window
-          examples:
-            - "2026-02-23T16:00:00Z"
+          example: "2026-02-23T16:00:00Z"
           format: date-time
           type: string
         start:
           description: Start time of the theft vulnerability window
-          examples:
-            - "2026-02-23T12:00:00Z"
+          example: "2026-02-23T12:00:00Z"
           format: date-time
           type: string
       required:
@@ -8708,14 +8640,12 @@ components:
       properties:
         amount:
           description: Amount of reagent in the bay at the time of 'last_updated'
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         burning_per_hour:
           description: Amount of reagent burning per hour
-          examples:
-            - 10
+          example: 10
           format: int64
           type: integer
         type_id:
@@ -8730,8 +8660,7 @@ components:
       properties:
         last_updated:
           description: Moment the 'amount' value was last updated; use 'burning_per_hour' to calculate the current value
-          examples:
-            - "2026-02-23T12:00:00Z"
+          example: "2026-02-23T12:00:00Z"
           format: date-time
           type: string
         reagents:
@@ -8747,14 +8676,12 @@ components:
       properties:
         allocated:
           description: Allocated power
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
         available:
           description: Available power
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
       required:
@@ -8777,14 +8704,12 @@ components:
       properties:
         allocated:
           description: Allocated workforce
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
         available:
           description: Available workforce
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
       required:
@@ -8811,9 +8736,8 @@ components:
             - properties:
                 transit:
                   description: Workforce is requested to be brought to transit
-                  type:
-                    - boolean
-                    - "null"
+                  nullable: true
+                  type: boolean
               title: transit
               type: object
         state:
@@ -8834,9 +8758,8 @@ components:
             - properties:
                 transit:
                   description: Workforce is being brought to transit
-                  type:
-                    - boolean
-                    - "null"
+                  nullable: true
+                  type: boolean
               title: transit
               type: object
       required:
@@ -8847,8 +8770,7 @@ components:
       properties:
         amount:
           description: Amount to be exported
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         solar_system_id:
@@ -8879,8 +8801,7 @@ components:
       properties:
         amount:
           description: Amount exported
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         solar_system_id:
@@ -8901,8 +8822,7 @@ components:
       properties:
         amount:
           description: Amount imported
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         solar_system_id:
@@ -8940,14 +8860,12 @@ components:
       properties:
         end:
           description: End time of the vulnerability window; if in the past, the Sovereignty Hub is in overtime
-          examples:
-            - "2026-02-23T16:00:00Z"
+          example: "2026-02-23T16:00:00Z"
           format: date-time
           type: string
         start:
           description: Start time of the vulnerability window; if in the past, the Sovereignty Hub is vulnerable right now
-          examples:
-            - "2026-02-23T12:00:00Z"
+          example: "2026-02-23T12:00:00Z"
           format: date-time
           type: string
       required:
@@ -8996,8 +8914,7 @@ components:
         ship_type_id:
           $ref: "#/components/schemas/TypeID"
           description: ID of the ship hull
-          examples:
-            - 587
+          example: 587
         tier:
           $ref: "#/components/schemas/CosmeticsSkinrTier"
           description: SKINR tier
@@ -9054,8 +8971,7 @@ components:
               type: object
         id:
           description: ID of cosmetic slot (see SDE for details)
-          examples:
-            - 1
+          example: 1
           format: int64
           type: integer
       required:
@@ -9118,8 +9034,7 @@ components:
       properties:
         id:
           description: ID of nanocoating component (see SDE for details)
-          examples:
-            - 67890
+          example: 67890
           format: int64
           type: integer
       required:
@@ -9132,8 +9047,7 @@ components:
           description: Pattern component configuration
         id:
           description: ID of pattern component (see SDE for details)
-          examples:
-            - 67890
+          example: 67890
           format: int64
           type: integer
       required:
@@ -9144,8 +9058,7 @@ components:
       properties:
         level:
           description: SKINR tier level
-          examples:
-            - 1
+          example: 1
           format: int64
           type: integer
       required:
@@ -9155,20 +9068,17 @@ components:
       properties:
         x:
           description: X coordinate
-          examples:
-            - 0
+          example: 0
           format: double
           type: number
         "y":
           description: Y coordinate
-          examples:
-            - 0
+          example: 0
           format: double
           type: number
         z:
           description: Z coordinate
-          examples:
-            - 0
+          example: 0
           format: double
           type: number
       required:
@@ -9180,26 +9090,22 @@ components:
       properties:
         w:
           description: W coordinate
-          examples:
-            - 1
+          example: 1
           format: double
           type: number
         x:
           description: X coordinate
-          examples:
-            - 1
+          example: 1
           format: double
           type: number
         "y":
           description: Y coordinate
-          examples:
-            - 0
+          example: 0
           format: double
           type: number
         z:
           description: Z coordinate
-          examples:
-            - 0
+          example: 0
           format: double
           type: number
       required:
@@ -9386,8 +9292,7 @@ components:
         type: integer
       type: array
     DungeonID:
-      examples:
-        - 12367
+      example: 12367
       format: int64
       type: integer
       x-common-model: "true"
@@ -9420,8 +9325,7 @@ components:
           description: The value at the given location
       type: object
     FactionID:
-      examples:
-        - 500002
+      example: 500002
       format: int64
       type: integer
       x-common-model: "true"
@@ -9566,14 +9470,12 @@ components:
           description: Job's ID
         last_modified:
           description: Job's last modified
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         name:
           description: Job's name
-          examples:
-            - Freelance Job Name
+          example: Freelance Job Name
           type: string
         progress:
           $ref: "#/components/schemas/FreelanceJobsDetailProgress"
@@ -9590,8 +9492,7 @@ components:
             - Completed
             - Expired
             - Deleted
-          examples:
-            - Active
+          example: Active
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -9614,8 +9515,7 @@ components:
       properties:
         acl_protected:
           description: Whether the job is protected by an ACL
-          examples:
-            - false
+          example: false
           type: boolean
         broadcast_locations:
           description: Solar systems where the job is broadcast
@@ -9635,8 +9535,7 @@ components:
           description: Solar system ID
         name:
           description: Solar system name
-          examples:
-            - Jita
+          example: Jita
           type: string
       required:
         - id
@@ -9646,8 +9545,7 @@ components:
       properties:
         method:
           description: Contribution method (see SDE for valid values)
-          examples:
-            - BoostShield
+          example: BoostShield
           type: string
         parameters:
           additionalProperties:
@@ -9680,8 +9578,7 @@ components:
           type: object
         version:
           description: Version of parameter definition used
-          examples:
-            - 1
+          example: 1
           format: int64
           type: integer
       required:
@@ -9693,32 +9590,27 @@ components:
       properties:
         contribution_per_participant_limit:
           description: Limit on the contribution of the individual participant
-          examples:
-            - 1000
+          example: 1000
           format: int64
           type: integer
         max_committed_participants:
           description: Maximum number of participants that can commit to this job
-          examples:
-            - 10000
+          example: 10000
           format: int64
           type: integer
         reward_per_contribution:
           description: ISK reward per contribution
-          examples:
-            - 123.5
+          example: 123.5
           format: double
           type: number
         submission_limit:
           description: Limit on amount of contribution per submission
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
         submission_multiplier:
           description: Multiplier towards progress per contribution
-          examples:
-            - 1.5
+          example: 1.5
           format: double
           type: number
       required:
@@ -9743,8 +9635,7 @@ components:
           description: Character ID
         name:
           description: Character name
-          examples:
-            - Creator Name
+          example: Creator Name
           type: string
       required:
         - id
@@ -9757,8 +9648,7 @@ components:
           description: Corporation ID
         name:
           description: Corporation name
-          examples:
-            - Creator Corporation
+          example: Creator Corporation
           type: string
       required:
         - id
@@ -9774,8 +9664,7 @@ components:
             - Industrialist
             - Enforcer
             - Soldier of Fortune
-          examples:
-            - Explorer
+          example: Explorer
           type: string
           x-enum-descriptions:
             - An unspecified career
@@ -9785,8 +9674,7 @@ components:
             - Soldier of Fortune career
         created:
           description: Moment this freelance job was created
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         creator:
@@ -9794,19 +9682,16 @@ components:
           description: Creator
         description:
           description: Description
-          examples:
-            - Freelance Job Description
+          example: Freelance Job Description
           type: string
         expires:
           description: Moment this freelance job expires
-          examples:
-            - "2025-11-01T00:01:00Z"
+          example: "2025-11-01T00:01:00Z"
           format: date-time
           type: string
         finished:
           description: Moment this freelance job transitioned to a non-active state
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
       required:
@@ -9822,14 +9707,12 @@ components:
           description: Job's ID
         last_modified:
           description: Job's last modified
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         name:
           description: Job's name
-          examples:
-            - Freelance Job Name
+          example: Freelance Job Name
           type: string
         progress:
           $ref: "#/components/schemas/FreelanceJobsDetailProgress"
@@ -9846,8 +9729,7 @@ components:
             - Completed
             - Expired
             - Deleted
-          examples:
-            - Active
+          example: Active
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -9867,8 +9749,7 @@ components:
       properties:
         value:
           description: Boolean value
-          examples:
-            - true
+          example: true
           type: boolean
       required:
         - value
@@ -9899,13 +9780,12 @@ components:
       properties:
         value_type:
           description: Type of the value(s)
-          examples:
-            - solarsystem
+          example: solarsystem
           type: string
         values:
           description: Value(s) of this type
-          examples:
-            - - "30001401"
+          example:
+            - "30001401"
           items:
             type: string
           type: array
@@ -9917,9 +9797,9 @@ components:
       properties:
         selected:
           description: Selected value(s)
-          examples:
-            - - self
-              - corporation
+          example:
+            - self
+            - corporation
           items:
             type: string
           type: array
@@ -9930,14 +9810,12 @@ components:
       properties:
         current:
           description: Current progress
-          examples:
-            - 50
+          example: 50
           format: int64
           type: integer
         desired:
           description: Desired progress
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
       required:
@@ -9948,14 +9826,12 @@ components:
       properties:
         maximum_age:
           description: Maximum age of the participant, in days
-          examples:
-            - 100
+          example: 100
           format: int64
           type: integer
         minimum_age:
           description: Minimum age of the participant, in days
-          examples:
-            - 10
+          example: 10
           format: int64
           type: integer
       type: object
@@ -9963,14 +9839,12 @@ components:
       properties:
         initial:
           description: Original amount of ISK that was reserved for this freelance job
-          examples:
-            - 12345.5
+          example: 12345.5
           format: double
           type: number
         remaining:
           description: Remaining ISK to be awarded
-          examples:
-            - 5432.1
+          example: 5432.1
           format: double
           type: number
       required:
@@ -10420,8 +10294,7 @@ components:
         type: object
       type: array
     GroupID:
-      examples:
-        - 1559
+      example: 1559
       format: int64
       type: integer
       x-common-model: "true"
@@ -10578,8 +10451,7 @@ components:
         type: object
       type: array
     ItemID:
-      examples:
-        - 1000000000001
+      example: 1000000000001
       format: int64
       type: integer
       x-common-model: "true"
@@ -11036,8 +10908,7 @@ components:
           description: Compatibility date of the route
         description:
           description: Description
-          examples:
-            - Updated response schema.
+          example: Updated response schema.
           type: string
         method:
           description: HTTP method of the route
@@ -11046,8 +10917,7 @@ components:
             - POST
             - PUT
             - DELETE
-          examples:
-            - GET
+          example: GET
           type: string
           x-enum-descriptions:
             - ""
@@ -11056,8 +10926,7 @@ components:
             - ""
         path:
           description: Path of the route
-          examples:
-            - /meta/changelog
+          example: /meta/changelog
           type: string
         type:
           description: Type of the change
@@ -11066,8 +10935,7 @@ components:
             - changed
             - new
             - removed
-          examples:
-            - breaking
+          example: breaking
           type: string
           x-enum-descriptions:
             - Breaking change
@@ -11095,8 +10963,7 @@ components:
       properties:
         current:
           description: The name ESI is going by today. It was almost certainly something else last time you looked.
-          examples:
-            - EVE Spring Inebriation (ESI)
+          example: EVE Spring Inebriation (ESI)
           type: string
         history:
           description: Every name ESI has ever gone by, newest first. It has never once been the same twice.
@@ -11111,13 +10978,11 @@ components:
       properties:
         date:
           description: The date ESI started insisting on this name (UTC-11).
-          examples:
-            - "2026-04-01"
+          example: "2026-04-01"
           type: string
         name:
           description: What those three letters allegedly stood for at the time.
-          examples:
-            - EVE Spring Inebriation (ESI)
+          example: EVE Spring Inebriation (ESI)
           type: string
       required:
         - date
@@ -11175,8 +11040,7 @@ components:
       properties:
         finished:
           description: Moment the campaign transitioned to a non-active state
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         id:
@@ -11184,14 +11048,12 @@ components:
           description: Campaign's ID
         progress:
           description: Campaign's progress
-          examples:
-            - 50
+          example: 50
           format: int64
           type: integer
         started:
           description: Moment the campaign started
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         state:
@@ -11201,8 +11063,7 @@ components:
             - Active
             - Completed
             - Expired
-          examples:
-            - Active
+          example: Active
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -11218,8 +11079,7 @@ components:
       properties:
         finished:
           description: Moment the campaign transitioned to a non-active state
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         id:
@@ -11227,14 +11087,12 @@ components:
           description: Campaign's ID
         progress:
           description: Campaign's progress
-          examples:
-            - 50
+          example: 50
           format: int64
           type: integer
         started:
           description: Moment the campaign started
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         state:
@@ -11244,8 +11102,7 @@ components:
             - Active
             - Completed
             - Expired
-          examples:
-            - Active
+          example: Active
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -11271,8 +11128,7 @@ components:
       properties:
         finished:
           description: Moment the objective transitioned to a non-active state
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         id:
@@ -11280,8 +11136,7 @@ components:
           description: Objective's ID
         last_modified:
           description: Objective's last modified
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         participants:
@@ -11289,14 +11144,12 @@ components:
           description: Objective's participants
         progress:
           description: Objective's progress
-          examples:
-            - 50
+          example: 50
           format: int64
           type: integer
         started:
           description: Moment the objective started
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         state:
@@ -11306,8 +11159,7 @@ components:
             - Active
             - Completed
             - Expired
-          examples:
-            - Active
+          example: Active
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -11325,8 +11177,7 @@ components:
       properties:
         finished:
           description: Moment the objective transitioned to a non-active state
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         id:
@@ -11334,8 +11185,7 @@ components:
           description: Objective's ID
         last_modified:
           description: Objective's last modified
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         participants:
@@ -11343,14 +11193,12 @@ components:
           description: Objective's participants
         progress:
           description: Objective's progress
-          examples:
-            - 50
+          example: 50
           format: int64
           type: integer
         started:
           description: Moment the objective started
-          examples:
-            - "2025-11-01T00:00:00Z"
+          example: "2025-11-01T00:00:00Z"
           format: date-time
           type: string
         state:
@@ -11360,8 +11208,7 @@ components:
             - Active
             - Completed
             - Expired
-          examples:
-            - Active
+          example: Active
           type: string
           x-enum-descriptions:
             - An unspecified state
@@ -11379,20 +11226,17 @@ components:
       properties:
         committed:
           description: Number of currently committed participants
-          examples:
-            - 1
+          example: 1
           format: int64
           type: integer
         contributors:
           description: Number of participants with at least one contribution
-          examples:
-            - 2
+          example: 2
           format: int64
           type: integer
         total:
           description: Number of participants (including those that resigned)
-          examples:
-            - 4
+          example: 4
           format: int64
           type: integer
       required:
@@ -11496,8 +11340,7 @@ components:
               type: object
         quantity:
           description: How many licenses remain in this listing
-          examples:
-            - 3
+          example: 3
           format: int64
           type: integer
         seller_id:
@@ -11531,20 +11374,17 @@ components:
         - price
       type: object
     PlanetID:
-      examples:
-        - 40000002
+      example: 40000002
       format: int64
       type: integer
       x-common-model: "true"
     RaceID:
-      examples:
-        - 1
+      example: 1
       format: int64
       type: integer
       x-common-model: "true"
     RegionID:
-      examples:
-        - 10000001
+      example: 10000001
       format: int64
       type: integer
       x-common-model: "true"
@@ -11607,14 +11447,12 @@ components:
       type: object
     ShipTreeGroupID:
       description: Ship tree group identifier.
-      examples:
-        - 1559
+      example: 1559
       format: int64
       type: integer
       x-common-model: "true"
     SkinrID:
-      examples:
-        - 00cbd91c168563120464ebe2eef0afadbe9c997774d353a9d3d6d78beb01b8c5
+      example: 00cbd91c168563120464ebe2eef0afadbe9c997774d353a9d3d6d78beb01b8c5
       type: string
     SkyhooksRaidable:
       properties:
@@ -11630,14 +11468,12 @@ components:
       properties:
         end:
           description: End time of the theft vulnerability window
-          examples:
-            - "2026-02-23T16:00:00Z"
+          example: "2026-02-23T16:00:00Z"
           format: date-time
           type: string
         start:
           description: Start time of the theft vulnerability window
-          examples:
-            - "2026-02-23T12:00:00Z"
+          example: "2026-02-23T12:00:00Z"
           format: date-time
           type: string
       required:
@@ -11661,8 +11497,7 @@ components:
         - theft_vulnerability
       type: object
     SolarSystemID:
-      examples:
-        - 30000001
+      example: 30000001
       format: int64
       type: integer
       x-common-model: "true"
@@ -11760,8 +11595,7 @@ components:
           description: Alliance that claimed this solar system
         claimed_since:
           description: Time the claim was made
-          examples:
-            - "2026-02-23T12:00:00Z"
+          example: "2026-02-23T12:00:00Z"
           format: date-time
           type: string
         corporation_id:
@@ -11772,8 +11606,7 @@ components:
           description: Solar system's development
         is_capital_system:
           description: Whether the system is the capital system of the alliance
-          examples:
-            - false
+          example: false
           type: boolean
         sovereignty_hub:
           $ref: "#/components/schemas/SovereigntySystemsSovereigntyhub"
@@ -11790,26 +11623,22 @@ components:
       properties:
         activity_defense_multiplier:
           description: Current Activity Defense Multiplier
-          examples:
-            - 1.2
+          example: 1.2
           format: double
           type: number
         industrial_level:
           description: Industrial level (0-5) of this solar system
-          examples:
-            - 0
+          example: 0
           format: int64
           type: integer
         military_level:
           description: Military level (0-5) of this solar system
-          examples:
-            - 3
+          example: 3
           format: int64
           type: integer
         strategic_level:
           description: Strategic level (0-5) of this solar system
-          examples:
-            - 5
+          example: 5
           format: int64
           type: integer
       required:
@@ -11871,14 +11700,12 @@ components:
       properties:
         end:
           description: End time of the vulnerability window; if in the past, the Sovereignty Hub is in overtime
-          examples:
-            - "2026-02-23T16:00:00Z"
+          example: "2026-02-23T16:00:00Z"
           format: date-time
           type: string
         start:
           description: Start time of the vulnerability window; if in the past, the Sovereignty Hub is vulnerable right now
-          examples:
-            - "2026-02-23T12:00:00Z"
+          example: "2026-02-23T12:00:00Z"
           format: date-time
           type: string
       required:
@@ -11886,8 +11713,7 @@ components:
         - end
       type: object
     StationID:
-      examples:
-        - 60000001
+      example: 60000001
       format: int64
       type: integer
       x-common-model: "true"
@@ -11895,19 +11721,16 @@ components:
       properties:
         players:
           description: Number of characters currently logged in
-          examples:
-            - 12345
+          example: 12345
           format: int64
           type: integer
         server_version:
           description: Build number of the cluster
-          examples:
-            - "1132976"
+          example: "1132976"
           type: string
         start_time:
           description: Moment the cluster started accepting connections
-          examples:
-            - "2017-01-02T12:34:56Z"
+          example: "2017-01-02T12:34:56Z"
           format: date-time
           type: string
         vip:
@@ -11920,14 +11743,12 @@ components:
         - start_time
       type: object
     TypeID:
-      examples:
-        - 587
+      example: 587
       format: int64
       type: integer
       x-common-model: "true"
     UUID:
-      examples:
-        - 3868eaed-8278-4cb7-9709-7d7de9c20dc7
+      example: 3868eaed-8278-4cb7-9709-7d7de9c20dc7
       format: uuid
       type: string
       x-common-model: "true"
@@ -12360,7 +12181,7 @@ info:
   termsOfService: https://support.eveonline.com/hc/en-us/articles/8414770561948-EVE-Online-Terms-of-Service
   title: EVE Static Information (ESI) - tranquility
   version: "2026-11-19"
-openapi: 3.1.0
+openapi: 3.0.3
 paths:
   /alliances:
     get:
