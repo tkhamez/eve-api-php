@@ -15,6 +15,13 @@ For generator library changes see https://github.com/OpenAPITools/openapi-genera
 
 ## Notable changes
 
+### 18.20261119.0
+
+- The OpenAPI specification file has been changed to version 3.0 (instead of 3.1).
+  The generator for version 3.1 is still in the beta phase.
+  This fixes an error in the type specifications for integers.
+  In addition, some descriptions have been removed.
+
 ### 17.20261119.0
 
 - Many endpoints under `/universe` have been removed, the replacement is the new SDE, see
