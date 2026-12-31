@@ -460,7 +460,7 @@ class CharactersDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets alliance_id
      *
-     * @param int|null $alliance_id Character's alliance ID
+     * @param int|null $alliance_id alliance_id
      *
      * @return self
      */
@@ -514,7 +514,7 @@ class CharactersDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets bloodline_id
      *
-     * @param int $bloodline_id Character's bloodline ID
+     * @param int $bloodline_id bloodline_id
      *
      * @return self
      */
@@ -541,7 +541,7 @@ class CharactersDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets character_title_id
      *
-     * @param string|null $character_title_id Character's equipped cosmetic title ID
+     * @param string|null $character_title_id character_title_id
      *
      * @return self
      */
@@ -568,7 +568,7 @@ class CharactersDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets corporation_id
      *
-     * @param int $corporation_id Character's corporation ID
+     * @param int $corporation_id corporation_id
      *
      * @return self
      */
@@ -649,7 +649,7 @@ class CharactersDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets faction_id
      *
-     * @param int|null $faction_id Character's faction ID
+     * @param int|null $faction_id faction_id
      *
      * @return self
      */
@@ -734,7 +734,7 @@ class CharactersDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets race_id
      *
-     * @param int $race_id Character's race ID
+     * @param int $race_id race_id
      *
      * @return self
      */

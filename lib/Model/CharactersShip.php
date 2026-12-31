@@ -325,7 +325,7 @@ class CharactersShip implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets ship_item_id
      *
-     * @param int $ship_item_id Unique identifier for this ship
+     * @param int $ship_item_id ship_item_id
      *
      * @return self
      */
@@ -379,7 +379,7 @@ class CharactersShip implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets ship_type_id
      *
-     * @param int $ship_type_id Type of the ship currently piloted
+     * @param int $ship_type_id ship_type_id
      *
      * @return self
      */

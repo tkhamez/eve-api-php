@@ -352,7 +352,7 @@ class CorporationsProjectsContributorsContributor implements ModelInterface, Arr
     /**
      * Sets id
      *
-     * @param int $id Contributor's character ID
+     * @param int $id id
      *
      * @return self
      */

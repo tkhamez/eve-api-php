@@ -450,7 +450,7 @@ class CorporationsProjectsDetail implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets contribution
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailContribution|null $contribution Project's contribution settings
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailContribution|null $contribution contribution
      *
      * @return self
      */
@@ -477,7 +477,7 @@ class CorporationsProjectsDetail implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets creator
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailCreator $creator Project's creator
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailCreator $creator creator
      *
      * @return self
      */
@@ -504,7 +504,7 @@ class CorporationsProjectsDetail implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets details
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailDetails $details Project's details
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailDetails $details details
      *
      * @return self
      */
@@ -531,7 +531,7 @@ class CorporationsProjectsDetail implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets id
      *
-     * @param string $id Project's ID
+     * @param string $id id
      *
      * @return self
      */
@@ -612,7 +612,7 @@ class CorporationsProjectsDetail implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets progress
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailProgress $progress Project's progress
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailProgress $progress progress
      *
      * @return self
      */
@@ -639,7 +639,7 @@ class CorporationsProjectsDetail implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets reward
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailReward|null $reward Project's reward
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailReward|null $reward reward
      *
      * @return self
      */

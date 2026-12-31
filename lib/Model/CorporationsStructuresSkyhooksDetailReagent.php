@@ -389,7 +389,7 @@ class CorporationsStructuresSkyhooksDetailReagent implements ModelInterface, Arr
     /**
      * Sets type_id
      *
-     * @param int $type_id Reagent's type ID
+     * @param int $type_id type_id
      *
      * @return self
      */

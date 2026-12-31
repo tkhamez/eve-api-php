@@ -392,7 +392,7 @@ class CorporationsFreelanceJobsParticipantsParticipant implements ModelInterface
     /**
      * Sets id
      *
-     * @param int $id Participant's character ID
+     * @param int $id id
      *
      * @return self
      */

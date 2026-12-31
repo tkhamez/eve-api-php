@@ -41,7 +41,7 @@ $apiInstance = new Tkhamez\Eve\API\Api\MilitaryCampaignsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$character_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the character
+$character_id = 56; // int | The ID of the character
 $after = 'after_example'; // string | Return records from after this cursor (mutual exclusive with 'before'). '0' to start from the beginning.
 $before = 'before_example'; // string | Return records from before this cursor (mutual exclusive with 'after'). '0' to start from the end.
 $limit = 10; // int | The amount of records to retrieve per request.
@@ -63,7 +63,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **character_id** | [**Int**](../Model/.md)| The ID of the character | |
+| **character_id** | **int**| The ID of the character | |
 | **after** | **string**| Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. | [optional] |
 | **before** | **string**| Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. | [optional] |
 | **limit** | **int**| The amount of records to retrieve per request. | [optional] [default to 10] |
@@ -117,7 +117,7 @@ $apiInstance = new Tkhamez\Eve\API\Api\MilitaryCampaignsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$character_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the character
+$character_id = 56; // int | The ID of the character
 $objective_id = 'objective_id_example'; // string | The ID of the objective
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
@@ -137,8 +137,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **character_id** | [**Int**](../Model/.md)| The ID of the character | |
-| **objective_id** | [**string**](../Model/.md)| The ID of the objective | |
+| **character_id** | **int**| The ID of the character | |
+| **objective_id** | **string**| The ID of the objective | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |
@@ -204,7 +204,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **campaign_id** | [**string**](../Model/.md)| The ID of the military campaign | |
+| **campaign_id** | **string**| The ID of the military campaign | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |
@@ -335,8 +335,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **campaign_id** | [**string**](../Model/.md)| The ID of the military campaign | |
-| **objective_id** | [**string**](../Model/.md)| The ID of the objective | |
+| **campaign_id** | **string**| The ID of the military campaign | |
+| **objective_id** | **string**| The ID of the objective | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |
@@ -405,7 +405,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **campaign_id** | [**string**](../Model/.md)| The ID of the military campaign | |
+| **campaign_id** | **string**| The ID of the military campaign | |
 | **after** | **string**| Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. | [optional] |
 | **before** | **string**| Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. | [optional] |
 | **limit** | **int**| The amount of records to retrieve per request. | [optional] [default to 10] |

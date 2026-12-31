@@ -305,7 +305,7 @@ class SovereigntySystemsFaction implements ModelInterface, ArrayAccess, \JsonSer
     /**
      * Sets faction_id
      *
-     * @param int $faction_id Faction that claimed this solar system
+     * @param int $faction_id faction_id
      *
      * @return self
      */

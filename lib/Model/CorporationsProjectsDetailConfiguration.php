@@ -415,7 +415,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets capture_fw_complex
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationcapturefwcomplex|null $capture_fw_complex Capture factional warfare complex
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationcapturefwcomplex|null $capture_fw_complex capture_fw_complex
      *
      * @return self
      */
@@ -442,7 +442,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets damage_ship
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdamageship|null $damage_ship Damage ship
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdamageship|null $damage_ship damage_ship
      *
      * @return self
      */
@@ -469,7 +469,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets defend_fw_complex
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdefendfwcomplex|null $defend_fw_complex Defend factional warfare complex
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdefendfwcomplex|null $defend_fw_complex defend_fw_complex
      *
      * @return self
      */
@@ -496,7 +496,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets deliver_item
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdeliveritem|null $deliver_item Deliver item
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdeliveritem|null $deliver_item deliver_item
      *
      * @return self
      */
@@ -523,7 +523,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets destroy_npc
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdestroynpc|null $destroy_npc Destroy NPC
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdestroynpc|null $destroy_npc destroy_npc
      *
      * @return self
      */
@@ -550,7 +550,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets destroy_ship
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdestroyship|null $destroy_ship Destroy ship
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdestroyship|null $destroy_ship destroy_ship
      *
      * @return self
      */
@@ -577,7 +577,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets earn_loyalty_point
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationearnloyaltypoints|null $earn_loyalty_point Earn loyalty point
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationearnloyaltypoints|null $earn_loyalty_point earn_loyalty_point
      *
      * @return self
      */
@@ -604,7 +604,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets lost_ship
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationlostship|null $lost_ship Lost ship
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationlostship|null $lost_ship lost_ship
      *
      * @return self
      */
@@ -631,7 +631,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets manual
      *
-     * @param object|null $manual Manual contribution
+     * @param object|null $manual manual
      *
      * @return self
      */
@@ -658,7 +658,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets manufacture_item
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationmanufactureitem|null $manufacture_item Manufacture item
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationmanufactureitem|null $manufacture_item manufacture_item
      *
      * @return self
      */
@@ -685,7 +685,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets mine_material
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationminematerial|null $mine_material Mine material
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationminematerial|null $mine_material mine_material
      *
      * @return self
      */
@@ -712,7 +712,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets remote_boost_shield
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationremoteboostshield|null $remote_boost_shield Remote boost shield
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationremoteboostshield|null $remote_boost_shield remote_boost_shield
      *
      * @return self
      */
@@ -739,7 +739,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets remote_repair_armor
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationremoterepairarmor|null $remote_repair_armor Remote repair armor
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationremoterepairarmor|null $remote_repair_armor remote_repair_armor
      *
      * @return self
      */
@@ -766,7 +766,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets salvage_wreck
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationsalvagewreck|null $salvage_wreck Salvage wreck
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationsalvagewreck|null $salvage_wreck salvage_wreck
      *
      * @return self
      */
@@ -793,7 +793,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets scan_signature
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationscansignature|null $scan_signature Scan signature
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationscansignature|null $scan_signature scan_signature
      *
      * @return self
      */
@@ -820,7 +820,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets ship_insurance
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationshipinsurance|null $ship_insurance Ship insurance
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationshipinsurance|null $ship_insurance ship_insurance
      *
      * @return self
      */
@@ -847,7 +847,7 @@ class CorporationsProjectsDetailConfiguration implements ModelInterface, ArrayAc
     /**
      * Sets unknown
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationunknown|null $unknown Unknown
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationunknown|null $unknown unknown
      *
      * @return self
      */

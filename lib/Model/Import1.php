@@ -302,7 +302,7 @@ class Import1 implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets import
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportstateimport|null $import Workforce is being imported
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportstateimport|null $import import
      *
      * @return self
      */

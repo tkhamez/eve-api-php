@@ -193,7 +193,7 @@ class CorporationApi
      *
      * Get corporation&#39;s public information
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -216,7 +216,7 @@ class CorporationApi
      *
      * Get corporation&#39;s public information
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -321,7 +321,7 @@ class CorporationApi
      *
      * Get corporation&#39;s public information
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -347,7 +347,7 @@ class CorporationApi
      *
      * Get corporation&#39;s public information
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -410,7 +410,7 @@ class CorporationApi
     /**
      * Create request for operation 'getCorporationsCorporationId'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')

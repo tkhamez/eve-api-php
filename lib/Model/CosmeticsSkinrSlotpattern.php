@@ -315,7 +315,7 @@ class CosmeticsSkinrSlotpattern implements ModelInterface, ArrayAccess, \JsonSer
     /**
      * Sets configuration
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrPatternconfiguration $configuration Pattern component configuration
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrPatternconfiguration $configuration configuration
      *
      * @return self
      */

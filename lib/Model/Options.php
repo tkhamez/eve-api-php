@@ -302,7 +302,7 @@ class Options implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets options
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParameteroptions|null $options Parameter that has one or more selected values
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParameteroptions|null $options options
      *
      * @return self
      */

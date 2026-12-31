@@ -312,7 +312,7 @@ class SovereigntySystemsSovereigntyhub implements ModelInterface, ArrayAccess, \
     /**
      * Sets id
      *
-     * @param int $id ID of the Sovereignty Hub
+     * @param int $id id
      *
      * @return self
      */
@@ -339,7 +339,7 @@ class SovereigntySystemsSovereigntyhub implements ModelInterface, ArrayAccess, \
     /**
      * Sets vulnerability_window
      *
-     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsVulnerabilitywindow|null $vulnerability_window Sovereignty Hub's vulnerability window; if omitted, this Sovereignty Hub is part of an active campaign
+     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsVulnerabilitywindow|null $vulnerability_window vulnerability_window
      *
      * @return self
      */

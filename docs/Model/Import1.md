@@ -4,6 +4,6 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**import** | [**\Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportstateimport**](CorporationsStructuresSovereigntyHubsDetailTransportstateimport.md) | Workforce is being imported | [optional]
+**import** | [**\Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportstateimport**](CorporationsStructuresSovereigntyHubsDetailTransportstateimport.md) |  | [optional]
 
 [[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)

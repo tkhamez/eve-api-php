@@ -302,7 +302,7 @@ class CorporationsProjectsDetailConfigurationmatcherarchetype implements ModelIn
     /**
      * Sets archetype_id
      *
-     * @param int|null $archetype_id Archetype's ID
+     * @param int|null $archetype_id archetype_id
      *
      * @return self
      */

@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **career** | **string** | Assigned career path |
 **created** | **\DateTime** | Moment this freelance job was created |
-**creator** | [**\Tkhamez\Eve\API\Model\FreelanceJobsDetailCreator**](FreelanceJobsDetailCreator.md) | Creator |
+**creator** | [**\Tkhamez\Eve\API\Model\FreelanceJobsDetailCreator**](FreelanceJobsDetailCreator.md) |  |
 **description** | **string** | Description |
 **expires** | **\DateTime** | Moment this freelance job expires | [optional]
 **finished** | **\DateTime** | Moment this freelance job transitioned to a non-active state | [optional]

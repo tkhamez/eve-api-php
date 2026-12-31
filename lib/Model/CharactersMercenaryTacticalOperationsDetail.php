@@ -379,7 +379,7 @@ class CharactersMercenaryTacticalOperationsDetail implements ModelInterface, Arr
     /**
      * Sets dungeon_type_id
      *
-     * @param int $dungeon_type_id Operation's dungeon type ID
+     * @param int $dungeon_type_id dungeon_type_id
      *
      * @return self
      */
@@ -433,7 +433,7 @@ class CharactersMercenaryTacticalOperationsDetail implements ModelInterface, Arr
     /**
      * Sets id
      *
-     * @param string $id Operation's ID
+     * @param string $id id
      *
      * @return self
      */
@@ -460,7 +460,7 @@ class CharactersMercenaryTacticalOperationsDetail implements ModelInterface, Arr
     /**
      * Sets mercenary_den_id
      *
-     * @param int $mercenary_den_id ID of Mercenary Den offering this operation
+     * @param int $mercenary_den_id mercenary_den_id
      *
      * @return self
      */

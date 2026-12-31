@@ -315,7 +315,7 @@ class CorporationsStructuresSkyhooksListingSkyhook implements ModelInterface, Ar
     /**
      * Sets id
      *
-     * @param int $id Skyhook's ID
+     * @param int $id id
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class CorporationsStructuresSkyhooksListingSkyhook implements ModelInterface, Ar
     /**
      * Sets planet_id
      *
-     * @param int $planet_id ID of the planet the Skyhook is anchored on
+     * @param int $planet_id planet_id
      *
      * @return self
      */

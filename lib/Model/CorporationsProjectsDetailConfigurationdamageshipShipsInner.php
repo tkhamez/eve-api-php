@@ -309,7 +309,7 @@ class CorporationsProjectsDetailConfigurationdamageshipShipsInner implements Mod
     /**
      * Sets type_id
      *
-     * @param int|null $type_id Ship's type ID
+     * @param int|null $type_id type_id
      *
      * @return self
      */
@@ -336,7 +336,7 @@ class CorporationsProjectsDetailConfigurationdamageshipShipsInner implements Mod
     /**
      * Sets group_id
      *
-     * @param int|null $group_id Ship's ship tree group ID
+     * @param int|null $group_id Ship tree group identifier.
      *
      * @return self
      */

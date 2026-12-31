@@ -302,7 +302,7 @@ class CaptureFwComplex implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets capture_fw_complex
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationcapturefwcomplex|null $capture_fw_complex Capture factional warfare complex
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationcapturefwcomplex|null $capture_fw_complex capture_fw_complex
      *
      * @return self
      */

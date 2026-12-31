@@ -130,8 +130,8 @@ class RoutesApi
      *
      * Get route between two systems
      *
-     * @param  Int $origin_system_id Origin system (required)
-     * @param  Int $destination_system_id Destination system (required)
+     * @param  int $origin_system_id Origin system (required)
+     * @param  int $destination_system_id Destination system (required)
      * @param  \Tkhamez\Eve\API\Model\RouteRequestBody $route_request_body route_request_body (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -155,8 +155,8 @@ class RoutesApi
      *
      * Get route between two systems
      *
-     * @param  Int $origin_system_id Origin system (required)
-     * @param  Int $destination_system_id Destination system (required)
+     * @param  int $origin_system_id Origin system (required)
+     * @param  int $destination_system_id Destination system (required)
      * @param  \Tkhamez\Eve\API\Model\RouteRequestBody $route_request_body (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -262,8 +262,8 @@ class RoutesApi
      *
      * Get route between two systems
      *
-     * @param  Int $origin_system_id Origin system (required)
-     * @param  Int $destination_system_id Destination system (required)
+     * @param  int $origin_system_id Origin system (required)
+     * @param  int $destination_system_id Destination system (required)
      * @param  \Tkhamez\Eve\API\Model\RouteRequestBody $route_request_body (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -290,8 +290,8 @@ class RoutesApi
      *
      * Get route between two systems
      *
-     * @param  Int $origin_system_id Origin system (required)
-     * @param  Int $destination_system_id Destination system (required)
+     * @param  int $origin_system_id Origin system (required)
+     * @param  int $destination_system_id Destination system (required)
      * @param  \Tkhamez\Eve\API\Model\RouteRequestBody $route_request_body (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -355,8 +355,8 @@ class RoutesApi
     /**
      * Create request for operation 'postRoute'
      *
-     * @param  Int $origin_system_id Origin system (required)
-     * @param  Int $destination_system_id Destination system (required)
+     * @param  int $origin_system_id Origin system (required)
+     * @param  int $destination_system_id Destination system (required)
      * @param  \Tkhamez\Eve\API\Model\RouteRequestBody $route_request_body (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)

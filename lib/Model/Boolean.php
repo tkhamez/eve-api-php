@@ -302,7 +302,7 @@ class Boolean implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets boolean
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParameterboolean|null $boolean Parameter that can be toggled
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParameterboolean|null $boolean boolean
      *
      * @return self
      */

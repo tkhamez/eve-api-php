@@ -317,7 +317,7 @@ class CorporationsStructuresSovereigntyHubsDetailTransportConfiguration implemen
     /**
      * Sets import
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportconfigurationimport|null $import Workforce is requested to be imported
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportconfigurationimport|null $import import
      *
      * @return self
      */
@@ -344,7 +344,7 @@ class CorporationsStructuresSovereigntyHubsDetailTransportConfiguration implemen
     /**
      * Sets export
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportconfigurationexport|null $export Workforce is requested to be exported
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportconfigurationexport|null $export export
      *
      * @return self
      */

@@ -53,8 +53,8 @@ $apiInstance = new Tkhamez\Eve\API\Api\AccessListApi(
     new GuzzleHttp\Client(),
     $config
 );
-$access_list_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the Access List
-$character_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the character
+$access_list_id = 56; // int | The ID of the Access List
+$character_id = 56; // int | The ID of the character
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
 $x_compatibility_date = '2026-11-19'; // string | The compatibility date for the request.

@@ -339,7 +339,7 @@ class CorporationsStructuresSovereigntyHubsDetailTransportconfigurationexport im
     /**
      * Sets solar_system_id
      *
-     * @param int|null $solar_system_id Destination's solar system ID
+     * @param int|null $solar_system_id solar_system_id
      *
      * @return self
      */

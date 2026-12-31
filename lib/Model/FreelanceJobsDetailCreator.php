@@ -315,7 +315,7 @@ class FreelanceJobsDetailCreator implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets character
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailCreatorcharacter $character Character that created the job
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailCreatorcharacter $character character
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class FreelanceJobsDetailCreator implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets corporation
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailCreatorcorporation $corporation Corporation that created the job
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailCreatorcorporation $corporation corporation
      *
      * @return self
      */

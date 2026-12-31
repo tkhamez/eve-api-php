@@ -378,7 +378,7 @@ class CorporationsStructuresSovereigntyHubsDetailUpgrade implements ModelInterfa
     /**
      * Sets type_id
      *
-     * @param int $type_id Upgrade's type ID
+     * @param int $type_id type_id
      *
      * @return self
      */

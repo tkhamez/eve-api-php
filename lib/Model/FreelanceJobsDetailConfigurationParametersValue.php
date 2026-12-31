@@ -323,7 +323,7 @@ class FreelanceJobsDetailConfigurationParametersValue implements ModelInterface,
     /**
      * Sets matcher
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametermatcher|null $matcher Parameter that matches a type
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametermatcher|null $matcher matcher
      *
      * @return self
      */
@@ -350,7 +350,7 @@ class FreelanceJobsDetailConfigurationParametersValue implements ModelInterface,
     /**
      * Sets options
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParameteroptions|null $options Parameter that has one or more selected values
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParameteroptions|null $options options
      *
      * @return self
      */
@@ -377,7 +377,7 @@ class FreelanceJobsDetailConfigurationParametersValue implements ModelInterface,
     /**
      * Sets boolean
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParameterboolean|null $boolean Parameter that can be toggled
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParameterboolean|null $boolean boolean
      *
      * @return self
      */
@@ -404,7 +404,7 @@ class FreelanceJobsDetailConfigurationParametersValue implements ModelInterface,
     /**
      * Sets corporation_item_delivery
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametercorporationitemdelivery|null $corporation_item_delivery Parameter for delivering items to a corporation
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametercorporationitemdelivery|null $corporation_item_delivery corporation_item_delivery
      *
      * @return self
      */

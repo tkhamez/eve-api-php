@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**compatibility_date** | **string** | Compatibility date of the route |
+**compatibility_date** | **string** |  |
 **description** | **string** | Description |
 **method** | **string** | HTTP method of the route |
 **path** | **string** | Path of the route |

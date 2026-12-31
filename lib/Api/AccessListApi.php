@@ -133,8 +133,8 @@ class AccessListApi
      *
      * Get Access List details
      *
-     * @param  Int $access_list_id The ID of the Access List (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $access_list_id The ID of the Access List (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -157,8 +157,8 @@ class AccessListApi
      *
      * Get Access List details
      *
-     * @param  Int $access_list_id The ID of the Access List (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $access_list_id The ID of the Access List (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -263,8 +263,8 @@ class AccessListApi
      *
      * Get Access List details
      *
-     * @param  Int $access_list_id The ID of the Access List (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $access_list_id The ID of the Access List (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -290,8 +290,8 @@ class AccessListApi
      *
      * Get Access List details
      *
-     * @param  Int $access_list_id The ID of the Access List (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $access_list_id The ID of the Access List (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -354,8 +354,8 @@ class AccessListApi
     /**
      * Create request for operation 'getCharactersAccessListsDetail'
      *
-     * @param  Int $access_list_id The ID of the Access List (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $access_list_id The ID of the Access List (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -504,7 +504,7 @@ class AccessListApi
      *
      * List Access Lists
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -527,7 +527,7 @@ class AccessListApi
      *
      * List Access Lists
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -632,7 +632,7 @@ class AccessListApi
      *
      * List Access Lists
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -658,7 +658,7 @@ class AccessListApi
      *
      * List Access Lists
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -721,7 +721,7 @@ class AccessListApi
     /**
      * Create request for operation 'getCharactersAccessListsListing'
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')

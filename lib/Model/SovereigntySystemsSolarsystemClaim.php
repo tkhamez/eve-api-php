@@ -317,7 +317,7 @@ class SovereigntySystemsSolarsystemClaim implements ModelInterface, ArrayAccess,
     /**
      * Sets faction
      *
-     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsFaction|null $faction Solar system is claimed by a faction
+     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsFaction|null $faction faction
      *
      * @return self
      */
@@ -344,7 +344,7 @@ class SovereigntySystemsSolarsystemClaim implements ModelInterface, ArrayAccess,
     /**
      * Sets alliance
      *
-     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsAlliance|null $alliance Solar system is claimed by an alliance
+     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsAlliance|null $alliance alliance
      *
      * @return self
      */

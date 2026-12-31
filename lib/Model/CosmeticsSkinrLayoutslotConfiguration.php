@@ -310,7 +310,7 @@ class CosmeticsSkinrLayoutslotConfiguration implements ModelInterface, ArrayAcce
     /**
      * Sets nanocoating
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrSlotnanocoating|null $nanocoating Nanocoating configuration
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrSlotnanocoating|null $nanocoating nanocoating
      *
      * @return self
      */
@@ -337,7 +337,7 @@ class CosmeticsSkinrLayoutslotConfiguration implements ModelInterface, ArrayAcce
     /**
      * Sets pattern
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrSlotpattern|null $pattern Pattern configuration
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrSlotpattern|null $pattern pattern
      *
      * @return self
      */

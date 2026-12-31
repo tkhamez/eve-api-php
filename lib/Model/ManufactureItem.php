@@ -302,7 +302,7 @@ class ManufactureItem implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets manufacture_item
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationmanufactureitem|null $manufacture_item Manufacture item
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationmanufactureitem|null $manufacture_item manufacture_item
      *
      * @return self
      */

@@ -369,7 +369,7 @@ class CorporationsStructuresSovereigntyHubsDetail implements ModelInterface, Arr
     /**
      * Sets fuel_access_list_id
      *
-     * @param int|null $fuel_access_list_id Access List with who can manage Sovereignty Hub's fuel
+     * @param int|null $fuel_access_list_id fuel_access_list_id
      *
      * @return self
      */
@@ -396,7 +396,7 @@ class CorporationsStructuresSovereigntyHubsDetail implements ModelInterface, Arr
     /**
      * Sets id
      *
-     * @param int $id Sovereignty Hub's ID
+     * @param int $id id
      *
      * @return self
      */
@@ -423,7 +423,7 @@ class CorporationsStructuresSovereigntyHubsDetail implements ModelInterface, Arr
     /**
      * Sets reagent_bay
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailReagentbay $reagent_bay Sovereignty Hub's reagent bay
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailReagentbay $reagent_bay reagent_bay
      *
      * @return self
      */
@@ -450,7 +450,7 @@ class CorporationsStructuresSovereigntyHubsDetail implements ModelInterface, Arr
     /**
      * Sets resources
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailResources $resources Sovereignty Hub's resources
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailResources $resources resources
      *
      * @return self
      */
@@ -477,7 +477,7 @@ class CorporationsStructuresSovereigntyHubsDetail implements ModelInterface, Arr
     /**
      * Sets solar_system_id
      *
-     * @param int $solar_system_id Sovereignty Hub's solar system ID
+     * @param int $solar_system_id solar_system_id
      *
      * @return self
      */
@@ -531,7 +531,7 @@ class CorporationsStructuresSovereigntyHubsDetail implements ModelInterface, Arr
     /**
      * Sets vulnerability_window
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailVulnerabilitywindow|null $vulnerability_window Sovereignty Hub's vulnerability window; if omitted, this Sovereignty Hub is part of an active campaign
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailVulnerabilitywindow|null $vulnerability_window vulnerability_window
      *
      * @return self
      */
@@ -558,7 +558,7 @@ class CorporationsStructuresSovereigntyHubsDetail implements ModelInterface, Arr
     /**
      * Sets workforce_transport
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransport $workforce_transport Sovereignty Hub's workforce transport settings
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransport $workforce_transport workforce_transport
      *
      * @return self
      */

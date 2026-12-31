@@ -396,7 +396,7 @@ class MilitaryCampaignsDetail implements ModelInterface, ArrayAccess, \JsonSeria
     /**
      * Sets id
      *
-     * @param string $id Campaign's ID
+     * @param string $id id
      *
      * @return self
      */

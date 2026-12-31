@@ -315,7 +315,7 @@ class CharactersStructuresMercenaryDensListingMercenaryden implements ModelInter
     /**
      * Sets id
      *
-     * @param int $id Mercenary Den's ID
+     * @param int $id id
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class CharactersStructuresMercenaryDensListingMercenaryden implements ModelInter
     /**
      * Sets planet_id
      *
-     * @param int $planet_id ID of the planet the Skyhook (to which the Mercenary Den is attached) is anchored on
+     * @param int $planet_id planet_id
      *
      * @return self
      */

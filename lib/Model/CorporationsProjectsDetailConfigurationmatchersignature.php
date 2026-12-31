@@ -302,7 +302,7 @@ class CorporationsProjectsDetailConfigurationmatchersignature implements ModelIn
     /**
      * Sets signature_type_id
      *
-     * @param int|null $signature_type_id Signature type's ID
+     * @param int|null $signature_type_id signature_type_id
      *
      * @return self
      */

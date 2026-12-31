@@ -479,7 +479,7 @@ class CharactersParagonHubSkinrItem implements ModelInterface, ArrayAccess, \Jso
     /**
      * Sets id
      *
-     * @param string $id Unique identifier of the listing
+     * @param string $id id
      *
      * @return self
      */
@@ -587,7 +587,7 @@ class CharactersParagonHubSkinrItem implements ModelInterface, ArrayAccess, \Jso
     /**
      * Sets seller_id
      *
-     * @param int $seller_id Character that posted the listing
+     * @param int $seller_id seller_id
      *
      * @return self
      */
@@ -614,7 +614,7 @@ class CharactersParagonHubSkinrItem implements ModelInterface, ArrayAccess, \Jso
     /**
      * Sets skinr_id
      *
-     * @param string $skinr_id SKINR license identifier
+     * @param string $skinr_id skinr_id
      *
      * @return self
      */

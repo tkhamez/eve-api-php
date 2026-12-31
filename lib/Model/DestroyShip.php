@@ -302,7 +302,7 @@ class DestroyShip implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets destroy_ship
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdestroyship|null $destroy_ship Destroy ship
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdestroyship|null $destroy_ship destroy_ship
      *
      * @return self
      */

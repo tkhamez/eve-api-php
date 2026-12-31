@@ -315,7 +315,7 @@ class RouteConnection implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets from
      *
-     * @param int $from From which system
+     * @param int $from from
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class RouteConnection implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets to
      *
-     * @param int $to To which system
+     * @param int $to to
      *
      * @return self
      */

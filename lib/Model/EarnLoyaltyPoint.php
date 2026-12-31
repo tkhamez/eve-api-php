@@ -302,7 +302,7 @@ class EarnLoyaltyPoint implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets earn_loyalty_point
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationearnloyaltypoints|null $earn_loyalty_point Earn loyalty point
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationearnloyaltypoints|null $earn_loyalty_point earn_loyalty_point
      *
      * @return self
      */

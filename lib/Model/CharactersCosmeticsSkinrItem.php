@@ -352,7 +352,7 @@ class CharactersCosmeticsSkinrItem implements ModelInterface, ArrayAccess, \Json
     /**
      * Sets skinr_id
      *
-     * @param string $skinr_id SKINR identifier
+     * @param string $skinr_id skinr_id
      *
      * @return self
      */

@@ -495,7 +495,7 @@ class CharactersSkillqueueSkill implements ModelInterface, ArrayAccess, \JsonSer
     /**
      * Sets skill_id
      *
-     * @param int $skill_id The TypeID of the skill
+     * @param int $skill_id skill_id
      *
      * @return self
      */

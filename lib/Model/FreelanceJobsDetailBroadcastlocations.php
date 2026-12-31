@@ -315,7 +315,7 @@ class FreelanceJobsDetailBroadcastlocations implements ModelInterface, ArrayAcce
     /**
      * Sets id
      *
-     * @param int $id Solar system ID
+     * @param int $id id
      *
      * @return self
      */

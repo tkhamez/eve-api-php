@@ -145,8 +145,8 @@ class StructuresApi
      *
      * Get Mercenary Den details
      *
-     * @param  Int $mercenary_den_id The ID of the Mercenary Den (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $mercenary_den_id The ID of the Mercenary Den (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -169,8 +169,8 @@ class StructuresApi
      *
      * Get Mercenary Den details
      *
-     * @param  Int $mercenary_den_id The ID of the Mercenary Den (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $mercenary_den_id The ID of the Mercenary Den (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -275,8 +275,8 @@ class StructuresApi
      *
      * Get Mercenary Den details
      *
-     * @param  Int $mercenary_den_id The ID of the Mercenary Den (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $mercenary_den_id The ID of the Mercenary Den (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -302,8 +302,8 @@ class StructuresApi
      *
      * Get Mercenary Den details
      *
-     * @param  Int $mercenary_den_id The ID of the Mercenary Den (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $mercenary_den_id The ID of the Mercenary Den (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -366,8 +366,8 @@ class StructuresApi
     /**
      * Create request for operation 'getCharactersStructuresMercenaryDensDetail'
      *
-     * @param  Int $mercenary_den_id The ID of the Mercenary Den (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $mercenary_den_id The ID of the Mercenary Den (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -516,7 +516,7 @@ class StructuresApi
      *
      * List Mercenary Dens
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -539,7 +539,7 @@ class StructuresApi
      *
      * List Mercenary Dens
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -644,7 +644,7 @@ class StructuresApi
      *
      * List Mercenary Dens
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -670,7 +670,7 @@ class StructuresApi
      *
      * List Mercenary Dens
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -733,7 +733,7 @@ class StructuresApi
     /**
      * Create request for operation 'getCharactersStructuresMercenaryDensListing'
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -867,8 +867,8 @@ class StructuresApi
      *
      * Get Skyhook details
      *
-     * @param  Int $skyhook_id The ID of the Skyhook (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $skyhook_id The ID of the Skyhook (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -891,8 +891,8 @@ class StructuresApi
      *
      * Get Skyhook details
      *
-     * @param  Int $skyhook_id The ID of the Skyhook (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $skyhook_id The ID of the Skyhook (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -997,8 +997,8 @@ class StructuresApi
      *
      * Get Skyhook details
      *
-     * @param  Int $skyhook_id The ID of the Skyhook (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $skyhook_id The ID of the Skyhook (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1024,8 +1024,8 @@ class StructuresApi
      *
      * Get Skyhook details
      *
-     * @param  Int $skyhook_id The ID of the Skyhook (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $skyhook_id The ID of the Skyhook (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1088,8 +1088,8 @@ class StructuresApi
     /**
      * Create request for operation 'getCorporationsStructuresSkyhooksDetail'
      *
-     * @param  Int $skyhook_id The ID of the Skyhook (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $skyhook_id The ID of the Skyhook (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1238,7 +1238,7 @@ class StructuresApi
      *
      * List Skyhooks
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1261,7 +1261,7 @@ class StructuresApi
      *
      * List Skyhooks
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1366,7 +1366,7 @@ class StructuresApi
      *
      * List Skyhooks
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1392,7 +1392,7 @@ class StructuresApi
      *
      * List Skyhooks
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1455,7 +1455,7 @@ class StructuresApi
     /**
      * Create request for operation 'getCorporationsStructuresSkyhooksListing'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1589,8 +1589,8 @@ class StructuresApi
      *
      * Get Sovereignty Hub details
      *
-     * @param  Int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1613,8 +1613,8 @@ class StructuresApi
      *
      * Get Sovereignty Hub details
      *
-     * @param  Int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1719,8 +1719,8 @@ class StructuresApi
      *
      * Get Sovereignty Hub details
      *
-     * @param  Int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1746,8 +1746,8 @@ class StructuresApi
      *
      * Get Sovereignty Hub details
      *
-     * @param  Int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1810,8 +1810,8 @@ class StructuresApi
     /**
      * Create request for operation 'getCorporationsStructuresSovereigntyHubsDetail'
      *
-     * @param  Int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $sovereignty_hub_id The ID of the Sovereignty Hub (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1960,7 +1960,7 @@ class StructuresApi
      *
      * List Sovereignty Hubs
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -1983,7 +1983,7 @@ class StructuresApi
      *
      * List Sovereignty Hubs
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -2088,7 +2088,7 @@ class StructuresApi
      *
      * List Sovereignty Hubs
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -2114,7 +2114,7 @@ class StructuresApi
      *
      * List Sovereignty Hubs
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -2177,7 +2177,7 @@ class StructuresApi
     /**
      * Create request for operation 'getCorporationsStructuresSovereigntyHubsListing'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')

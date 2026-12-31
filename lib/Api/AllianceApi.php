@@ -466,7 +466,7 @@ class AllianceApi
      *
      * Get alliance&#39;s public information
      *
-     * @param  Int $alliance_id The ID of the alliance (required)
+     * @param  int $alliance_id The ID of the alliance (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -489,7 +489,7 @@ class AllianceApi
      *
      * Get alliance&#39;s public information
      *
-     * @param  Int $alliance_id The ID of the alliance (required)
+     * @param  int $alliance_id The ID of the alliance (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -594,7 +594,7 @@ class AllianceApi
      *
      * Get alliance&#39;s public information
      *
-     * @param  Int $alliance_id The ID of the alliance (required)
+     * @param  int $alliance_id The ID of the alliance (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -620,7 +620,7 @@ class AllianceApi
      *
      * Get alliance&#39;s public information
      *
-     * @param  Int $alliance_id The ID of the alliance (required)
+     * @param  int $alliance_id The ID of the alliance (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -683,7 +683,7 @@ class AllianceApi
     /**
      * Create request for operation 'getAlliancesAllianceId'
      *
-     * @param  Int $alliance_id The ID of the alliance (required)
+     * @param  int $alliance_id The ID of the alliance (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')

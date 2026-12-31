@@ -302,7 +302,7 @@ class StationId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets station_id
      *
-     * @param int|null $station_id Station's ID
+     * @param int|null $station_id station_id
      *
      * @return self
      */

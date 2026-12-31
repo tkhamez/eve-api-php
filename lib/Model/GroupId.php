@@ -302,7 +302,7 @@ class GroupId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets group_id
      *
-     * @param int|null $group_id Ship's ship tree group ID
+     * @param int|null $group_id Ship tree group identifier.
      *
      * @return self
      */

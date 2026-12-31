@@ -359,7 +359,7 @@ class AlliancesDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets creator_corporation_id
      *
-     * @param int $creator_corporation_id Alliance's creator corporation ID
+     * @param int $creator_corporation_id creator_corporation_id
      *
      * @return self
      */
@@ -386,7 +386,7 @@ class AlliancesDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets creator_id
      *
-     * @param int $creator_id Alliance's creator ID
+     * @param int $creator_id creator_id
      *
      * @return self
      */
@@ -440,7 +440,7 @@ class AlliancesDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets executor_corporation_id
      *
-     * @param int|null $executor_corporation_id Alliance's executor corporation ID
+     * @param int|null $executor_corporation_id executor_corporation_id
      *
      * @return self
      */
@@ -467,7 +467,7 @@ class AlliancesDetail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets faction_id
      *
-     * @param int|null $faction_id Alliance's faction ID
+     * @param int|null $faction_id faction_id
      *
      * @return self
      */

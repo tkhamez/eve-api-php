@@ -405,7 +405,7 @@ class MetaChangelogEntry implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets compatibility_date
      *
-     * @param string $compatibility_date Compatibility date of the route
+     * @param string $compatibility_date compatibility_date
      *
      * @return self
      */

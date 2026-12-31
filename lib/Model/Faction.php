@@ -302,7 +302,7 @@ class Faction implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets faction
      *
-     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsFaction|null $faction Solar system is claimed by a faction
+     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsFaction|null $faction faction
      *
      * @return self
      */

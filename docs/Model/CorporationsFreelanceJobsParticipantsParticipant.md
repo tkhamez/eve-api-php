@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **contributed** | **int** | Participant&#39;s contributed progress |
-**id** | **int** | Participant&#39;s character ID |
+**id** | **int** |  |
 **name** | **string** | Participant&#39;s name |
 **state** | **string** | Participant&#39;s state |
 

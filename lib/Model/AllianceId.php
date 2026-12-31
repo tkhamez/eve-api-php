@@ -302,7 +302,7 @@ class AllianceId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets alliance_id
      *
-     * @param int|null $alliance_id Alliance the listing is visible to
+     * @param int|null $alliance_id alliance_id
      *
      * @return self
      */

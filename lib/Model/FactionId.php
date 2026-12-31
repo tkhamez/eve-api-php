@@ -302,7 +302,7 @@ class FactionId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets faction_id
      *
-     * @param int|null $faction_id Faction's ID
+     * @param int|null $faction_id faction_id
      *
      * @return self
      */

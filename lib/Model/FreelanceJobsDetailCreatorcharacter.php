@@ -315,7 +315,7 @@ class FreelanceJobsDetailCreatorcharacter implements ModelInterface, ArrayAccess
     /**
      * Sets id
      *
-     * @param int $id Character ID
+     * @param int $id id
      *
      * @return self
      */

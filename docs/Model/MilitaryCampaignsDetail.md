@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **finished** | **\DateTime** | Moment the campaign transitioned to a non-active state | [optional]
-**id** | **string** | Campaign&#39;s ID |
+**id** | **string** |  |
 **progress** | **int** | Campaign&#39;s progress |
 **started** | **\DateTime** | Moment the campaign started | [optional]
 **state** | **string** | Campaign&#39;s state |

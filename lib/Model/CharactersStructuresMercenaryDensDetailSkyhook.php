@@ -325,7 +325,7 @@ class CharactersStructuresMercenaryDensDetailSkyhook implements ModelInterface, 
     /**
      * Sets corporation_id
      *
-     * @param int $corporation_id Corporation that owns the Skyhook
+     * @param int $corporation_id corporation_id
      *
      * @return self
      */
@@ -352,7 +352,7 @@ class CharactersStructuresMercenaryDensDetailSkyhook implements ModelInterface, 
     /**
      * Sets id
      *
-     * @param int $id Skyhook's ID
+     * @param int $id id
      *
      * @return self
      */
@@ -379,7 +379,7 @@ class CharactersStructuresMercenaryDensDetailSkyhook implements ModelInterface, 
     /**
      * Sets planet_id
      *
-     * @param int $planet_id ID of the planet the Skyhook is anchored on
+     * @param int $planet_id planet_id
      *
      * @return self
      */

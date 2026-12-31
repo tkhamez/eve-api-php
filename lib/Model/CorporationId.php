@@ -302,7 +302,7 @@ class CorporationId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets corporation_id
      *
-     * @param int|null $corporation_id Corporation the listing is visible to
+     * @param int|null $corporation_id corporation_id
      *
      * @return self
      */

@@ -302,7 +302,7 @@ class Pattern implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets pattern
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrSlotpattern|null $pattern Pattern configuration
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrSlotpattern|null $pattern pattern
      *
      * @return self
      */

@@ -4,6 +4,6 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**salvage_wreck** | [**\Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationsalvagewreck**](CorporationsProjectsDetailConfigurationsalvagewreck.md) | Salvage wreck | [optional]
+**salvage_wreck** | [**\Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationsalvagewreck**](CorporationsProjectsDetailConfigurationsalvagewreck.md) |  | [optional]
 
 [[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)

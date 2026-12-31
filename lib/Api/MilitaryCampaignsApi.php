@@ -145,7 +145,7 @@ class MilitaryCampaignsApi
      *
      * List character participation in military campaigns
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -171,7 +171,7 @@ class MilitaryCampaignsApi
      *
      * List character participation in military campaigns
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -279,7 +279,7 @@ class MilitaryCampaignsApi
      *
      * List character participation in military campaigns
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -308,7 +308,7 @@ class MilitaryCampaignsApi
      *
      * List character participation in military campaigns
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -374,7 +374,7 @@ class MilitaryCampaignsApi
     /**
      * Create request for operation 'getCharactersMilitaryCampaignsObjectivesListing'
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -547,7 +547,7 @@ class MilitaryCampaignsApi
      *
      * Get character military campaign objective participation
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $objective_id The ID of the objective (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -571,7 +571,7 @@ class MilitaryCampaignsApi
      *
      * Get character military campaign objective participation
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $objective_id The ID of the objective (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -677,7 +677,7 @@ class MilitaryCampaignsApi
      *
      * Get character military campaign objective participation
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $objective_id The ID of the objective (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -704,7 +704,7 @@ class MilitaryCampaignsApi
      *
      * Get character military campaign objective participation
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $objective_id The ID of the objective (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -768,7 +768,7 @@ class MilitaryCampaignsApi
     /**
      * Create request for operation 'getCharactersMilitaryCampaignsObjectivesParticipation'
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $objective_id The ID of the objective (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)

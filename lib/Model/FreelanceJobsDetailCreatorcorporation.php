@@ -315,7 +315,7 @@ class FreelanceJobsDetailCreatorcorporation implements ModelInterface, ArrayAcce
     /**
      * Sets id
      *
-     * @param int $id Corporation ID
+     * @param int $id id
      *
      * @return self
      */

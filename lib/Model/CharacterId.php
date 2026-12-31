@@ -302,7 +302,7 @@ class CharacterId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets character_id
      *
-     * @param int|null $character_id Character the listing is visible to
+     * @param int|null $character_id character_id
      *
      * @return self
      */

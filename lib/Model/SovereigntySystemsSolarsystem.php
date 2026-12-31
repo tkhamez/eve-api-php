@@ -342,7 +342,7 @@ class SovereigntySystemsSolarsystem implements ModelInterface, ArrayAccess, \Jso
     /**
      * Sets solar_system_id
      *
-     * @param int $solar_system_id ID of the solar system
+     * @param int $solar_system_id solar_system_id
      *
      * @return self
      */

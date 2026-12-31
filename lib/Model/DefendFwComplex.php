@@ -302,7 +302,7 @@ class DefendFwComplex implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets defend_fw_complex
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdefendfwcomplex|null $defend_fw_complex Defend factional warfare complex
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdefendfwcomplex|null $defend_fw_complex defend_fw_complex
      *
      * @return self
      */

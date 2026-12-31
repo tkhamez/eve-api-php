@@ -532,7 +532,7 @@ class CorporationsDetail implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets alliance_id
      *
-     * @param int|null $alliance_id Alliance the corporation is a member of (Player-owned corporation only)
+     * @param int|null $alliance_id alliance_id
      *
      * @return self
      */
@@ -559,7 +559,7 @@ class CorporationsDetail implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets ceo_id
      *
-     * @param int|null $ceo_id Corporation's CEO ID
+     * @param int|null $ceo_id ceo_id
      *
      * @return self
      */
@@ -586,7 +586,7 @@ class CorporationsDetail implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets creator_id
      *
-     * @param int|null $creator_id Corporation's creator ID
+     * @param int|null $creator_id creator_id
      *
      * @return self
      */
@@ -667,7 +667,7 @@ class CorporationsDetail implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets enlisted_faction_id
      *
-     * @param int|null $enlisted_faction_id Faction the corporation is enlisted in (Player-owned corporation only)
+     * @param int|null $enlisted_faction_id enlisted_faction_id
      *
      * @return self
      */
@@ -725,7 +725,7 @@ class CorporationsDetail implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets home_station_id
      *
-     * @param int $home_station_id Corporation's home station ID
+     * @param int $home_station_id home_station_id
      *
      * @return self
      */
@@ -806,7 +806,7 @@ class CorporationsDetail implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets palette
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsDetailPalette|null $palette Corporation's palette colors (Player-owned corporation only)
+     * @param \Tkhamez\Eve\API\Model\CorporationsDetailPalette|null $palette palette
      *
      * @return self
      */
@@ -891,7 +891,7 @@ class CorporationsDetail implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets tax_rates
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsDetailTaxrates $tax_rates Corporation's tax rates
+     * @param \Tkhamez\Eve\API\Model\CorporationsDetailTaxrates $tax_rates tax_rates
      *
      * @return self
      */

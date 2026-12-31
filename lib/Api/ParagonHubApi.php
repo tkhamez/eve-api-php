@@ -142,7 +142,7 @@ class ParagonHubApi
      *
      * List a character&#39;s Paragon Hub SKINR listings
      *
-     * @param  Int $character_id The ID of the character whose listings to return (required)
+     * @param  int $character_id The ID of the character whose listings to return (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -168,7 +168,7 @@ class ParagonHubApi
      *
      * List a character&#39;s Paragon Hub SKINR listings
      *
-     * @param  Int $character_id The ID of the character whose listings to return (required)
+     * @param  int $character_id The ID of the character whose listings to return (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -276,7 +276,7 @@ class ParagonHubApi
      *
      * List a character&#39;s Paragon Hub SKINR listings
      *
-     * @param  Int $character_id The ID of the character whose listings to return (required)
+     * @param  int $character_id The ID of the character whose listings to return (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -305,7 +305,7 @@ class ParagonHubApi
      *
      * List a character&#39;s Paragon Hub SKINR listings
      *
-     * @param  Int $character_id The ID of the character whose listings to return (required)
+     * @param  int $character_id The ID of the character whose listings to return (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -371,7 +371,7 @@ class ParagonHubApi
     /**
      * Create request for operation 'getCharactersParagonHubSkinr'
      *
-     * @param  Int $character_id The ID of the character whose listings to return (required)
+     * @param  int $character_id The ID of the character whose listings to return (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -922,7 +922,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at an alliance
      *
-     * @param  Int $alliance_id The ID of the alliance the listings are targeted at (required)
+     * @param  int $alliance_id The ID of the alliance the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -948,7 +948,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at an alliance
      *
-     * @param  Int $alliance_id The ID of the alliance the listings are targeted at (required)
+     * @param  int $alliance_id The ID of the alliance the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1056,7 +1056,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at an alliance
      *
-     * @param  Int $alliance_id The ID of the alliance the listings are targeted at (required)
+     * @param  int $alliance_id The ID of the alliance the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1085,7 +1085,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at an alliance
      *
-     * @param  Int $alliance_id The ID of the alliance the listings are targeted at (required)
+     * @param  int $alliance_id The ID of the alliance the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1151,7 +1151,7 @@ class ParagonHubApi
     /**
      * Create request for operation 'getParagonHubSkinrAlliances'
      *
-     * @param  Int $alliance_id The ID of the alliance the listings are targeted at (required)
+     * @param  int $alliance_id The ID of the alliance the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1324,7 +1324,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at a character
      *
-     * @param  Int $character_id The ID of the character the listings are targeted at (required)
+     * @param  int $character_id The ID of the character the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1350,7 +1350,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at a character
      *
-     * @param  Int $character_id The ID of the character the listings are targeted at (required)
+     * @param  int $character_id The ID of the character the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1458,7 +1458,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at a character
      *
-     * @param  Int $character_id The ID of the character the listings are targeted at (required)
+     * @param  int $character_id The ID of the character the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1487,7 +1487,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at a character
      *
-     * @param  Int $character_id The ID of the character the listings are targeted at (required)
+     * @param  int $character_id The ID of the character the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1553,7 +1553,7 @@ class ParagonHubApi
     /**
      * Create request for operation 'getParagonHubSkinrCharacters'
      *
-     * @param  Int $character_id The ID of the character the listings are targeted at (required)
+     * @param  int $character_id The ID of the character the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1726,7 +1726,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at a corporation
      *
-     * @param  Int $corporation_id The ID of the corporation the listings are targeted at (required)
+     * @param  int $corporation_id The ID of the corporation the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1752,7 +1752,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at a corporation
      *
-     * @param  Int $corporation_id The ID of the corporation the listings are targeted at (required)
+     * @param  int $corporation_id The ID of the corporation the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1860,7 +1860,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at a corporation
      *
-     * @param  Int $corporation_id The ID of the corporation the listings are targeted at (required)
+     * @param  int $corporation_id The ID of the corporation the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1889,7 +1889,7 @@ class ParagonHubApi
      *
      * List Paragon Hub SKINR listings targeted at a corporation
      *
-     * @param  Int $corporation_id The ID of the corporation the listings are targeted at (required)
+     * @param  int $corporation_id The ID of the corporation the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1955,7 +1955,7 @@ class ParagonHubApi
     /**
      * Create request for operation 'getParagonHubSkinrCorporations'
      *
-     * @param  Int $corporation_id The ID of the corporation the listings are targeted at (required)
+     * @param  int $corporation_id The ID of the corporation the listings are targeted at (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)

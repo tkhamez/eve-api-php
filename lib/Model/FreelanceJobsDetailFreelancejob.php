@@ -386,7 +386,7 @@ class FreelanceJobsDetailFreelancejob implements ModelInterface, ArrayAccess, \J
     /**
      * Sets id
      *
-     * @param string $id Job's ID
+     * @param string $id id
      *
      * @return self
      */
@@ -467,7 +467,7 @@ class FreelanceJobsDetailFreelancejob implements ModelInterface, ArrayAccess, \J
     /**
      * Sets progress
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailProgress $progress Job's progress
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailProgress $progress progress
      *
      * @return self
      */
@@ -494,7 +494,7 @@ class FreelanceJobsDetailFreelancejob implements ModelInterface, ArrayAccess, \J
     /**
      * Sets reward
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailReward|null $reward Job's reward
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailReward|null $reward reward
      *
      * @return self
      */

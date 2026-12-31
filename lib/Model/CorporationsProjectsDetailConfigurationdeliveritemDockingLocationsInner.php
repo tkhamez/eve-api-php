@@ -309,7 +309,7 @@ class CorporationsProjectsDetailConfigurationdeliveritemDockingLocationsInner im
     /**
      * Sets structure_id
      *
-     * @param int|null $structure_id Structure's ID
+     * @param int|null $structure_id structure_id
      *
      * @return self
      */
@@ -336,7 +336,7 @@ class CorporationsProjectsDetailConfigurationdeliveritemDockingLocationsInner im
     /**
      * Sets station_id
      *
-     * @param int|null $station_id Station's ID
+     * @param int|null $station_id station_id
      *
      * @return self
      */

@@ -315,7 +315,7 @@ class CorporationsStructuresSovereigntyHubsDetailResources implements ModelInter
     /**
      * Sets power
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailResourcepower $power Sovereignty Hub's power
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailResourcepower $power power
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class CorporationsStructuresSovereigntyHubsDetailResources implements ModelInter
     /**
      * Sets workforce
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailResourceworkforce $workforce Sovereignty Hub's workforce
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailResourceworkforce $workforce workforce
      *
      * @return self
      */

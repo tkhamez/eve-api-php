@@ -302,7 +302,7 @@ class DamageShip implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets damage_ship
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdamageship|null $damage_ship Damage ship
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdamageship|null $damage_ship damage_ship
      *
      * @return self
      */

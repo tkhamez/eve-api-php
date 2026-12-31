@@ -362,7 +362,7 @@ class CosmeticsSkinr implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets creator_id
      *
-     * @param int $creator_id SKINR creator character ID
+     * @param int $creator_id creator_id
      *
      * @return self
      */
@@ -389,7 +389,7 @@ class CosmeticsSkinr implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets id
      *
-     * @param string $id SKINR ID
+     * @param string $id id
      *
      * @return self
      */
@@ -416,7 +416,7 @@ class CosmeticsSkinr implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets layout
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrLayout $layout SKINR layout
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrLayout $layout layout
      *
      * @return self
      */
@@ -497,7 +497,7 @@ class CosmeticsSkinr implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets ship_type_id
      *
-     * @param int $ship_type_id ID of the ship hull
+     * @param int $ship_type_id ship_type_id
      *
      * @return self
      */
@@ -524,7 +524,7 @@ class CosmeticsSkinr implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets tier
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrTier $tier SKINR tier
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrTier $tier tier
      *
      * @return self
      */

@@ -302,7 +302,7 @@ class SalvageWreck implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets salvage_wreck
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationsalvagewreck|null $salvage_wreck Salvage wreck
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationsalvagewreck|null $salvage_wreck salvage_wreck
      *
      * @return self
      */

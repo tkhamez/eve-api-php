@@ -302,7 +302,7 @@ class Alliance implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets alliance
      *
-     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsAlliance|null $alliance Solar system is claimed by an alliance
+     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsAlliance|null $alliance alliance
      *
      * @return self
      */

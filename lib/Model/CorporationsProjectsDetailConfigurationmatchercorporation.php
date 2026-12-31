@@ -302,7 +302,7 @@ class CorporationsProjectsDetailConfigurationmatchercorporation implements Model
     /**
      * Sets corporation_id
      *
-     * @param int|null $corporation_id Corporation's ID
+     * @param int|null $corporation_id corporation_id
      *
      * @return self
      */

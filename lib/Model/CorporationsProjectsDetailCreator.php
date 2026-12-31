@@ -315,7 +315,7 @@ class CorporationsProjectsDetailCreator implements ModelInterface, ArrayAccess, 
     /**
      * Sets id
      *
-     * @param int $id Creator's character ID
+     * @param int $id id
      *
      * @return self
      */

@@ -139,9 +139,9 @@ class CorporationProjectsApi
      *
      * Get your project contribution
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -164,9 +164,9 @@ class CorporationProjectsApi
      *
      * Get your project contribution
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -271,9 +271,9 @@ class CorporationProjectsApi
      *
      * Get your project contribution
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -299,9 +299,9 @@ class CorporationProjectsApi
      *
      * Get your project contribution
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -364,9 +364,9 @@ class CorporationProjectsApi
     /**
      * Create request for operation 'getCorporationsProjectsContribution'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -530,7 +530,7 @@ class CorporationProjectsApi
      *
      * List project contributors
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -557,7 +557,7 @@ class CorporationProjectsApi
      *
      * List project contributors
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -666,7 +666,7 @@ class CorporationProjectsApi
      *
      * List project contributors
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -696,7 +696,7 @@ class CorporationProjectsApi
      *
      * List project contributors
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -763,7 +763,7 @@ class CorporationProjectsApi
     /**
      * Create request for operation 'getCorporationsProjectsContributors'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -952,7 +952,7 @@ class CorporationProjectsApi
      *
      * Get project details
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -976,7 +976,7 @@ class CorporationProjectsApi
      *
      * Get project details
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -1082,7 +1082,7 @@ class CorporationProjectsApi
      *
      * Get project details
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -1109,7 +1109,7 @@ class CorporationProjectsApi
      *
      * Get project details
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -1173,7 +1173,7 @@ class CorporationProjectsApi
     /**
      * Create request for operation 'getCorporationsProjectsDetail'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $project_id The ID of the project (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -1323,7 +1323,7 @@ class CorporationProjectsApi
      *
      * List corporation projects
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1350,7 +1350,7 @@ class CorporationProjectsApi
      *
      * List corporation projects
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1459,7 +1459,7 @@ class CorporationProjectsApi
      *
      * List corporation projects
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1489,7 +1489,7 @@ class CorporationProjectsApi
      *
      * List corporation projects
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1556,7 +1556,7 @@ class CorporationProjectsApi
     /**
      * Create request for operation 'getCorporationsProjectsListing'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)

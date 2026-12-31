@@ -302,7 +302,7 @@ class ScanSignature implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets scan_signature
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationscansignature|null $scan_signature Scan signature
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationscansignature|null $scan_signature scan_signature
      *
      * @return self
      */

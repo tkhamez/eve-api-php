@@ -137,7 +137,7 @@ class ActivitiesApi
      * Get Mercenary Tactical Operation details
      *
      * @param  string $operation_id The ID of the operation (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -161,7 +161,7 @@ class ActivitiesApi
      * Get Mercenary Tactical Operation details
      *
      * @param  string $operation_id The ID of the operation (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -267,7 +267,7 @@ class ActivitiesApi
      * Get Mercenary Tactical Operation details
      *
      * @param  string $operation_id The ID of the operation (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -294,7 +294,7 @@ class ActivitiesApi
      * Get Mercenary Tactical Operation details
      *
      * @param  string $operation_id The ID of the operation (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -358,7 +358,7 @@ class ActivitiesApi
      * Create request for operation 'getCharactersMercenaryTacticalOperationsDetail'
      *
      * @param  string $operation_id The ID of the operation (required)
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -507,7 +507,7 @@ class ActivitiesApi
      *
      * List Mercenary Tactical Operations
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -530,7 +530,7 @@ class ActivitiesApi
      *
      * List Mercenary Tactical Operations
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -635,7 +635,7 @@ class ActivitiesApi
      *
      * List Mercenary Tactical Operations
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -661,7 +661,7 @@ class ActivitiesApi
      *
      * List Mercenary Tactical Operations
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -724,7 +724,7 @@ class ActivitiesApi
     /**
      * Create request for operation 'getCharactersMercenaryTacticalOperationsListing'
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')

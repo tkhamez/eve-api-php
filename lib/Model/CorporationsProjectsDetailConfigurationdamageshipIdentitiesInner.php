@@ -323,7 +323,7 @@ class CorporationsProjectsDetailConfigurationdamageshipIdentitiesInner implement
     /**
      * Sets character_id
      *
-     * @param int|null $character_id Character the listing is visible to
+     * @param int|null $character_id character_id
      *
      * @return self
      */
@@ -350,7 +350,7 @@ class CorporationsProjectsDetailConfigurationdamageshipIdentitiesInner implement
     /**
      * Sets corporation_id
      *
-     * @param int|null $corporation_id Corporation the listing is visible to
+     * @param int|null $corporation_id corporation_id
      *
      * @return self
      */
@@ -377,7 +377,7 @@ class CorporationsProjectsDetailConfigurationdamageshipIdentitiesInner implement
     /**
      * Sets alliance_id
      *
-     * @param int|null $alliance_id Alliance the listing is visible to
+     * @param int|null $alliance_id alliance_id
      *
      * @return self
      */
@@ -404,7 +404,7 @@ class CorporationsProjectsDetailConfigurationdamageshipIdentitiesInner implement
     /**
      * Sets faction_id
      *
-     * @param int|null $faction_id Faction's ID
+     * @param int|null $faction_id faction_id
      *
      * @return self
      */

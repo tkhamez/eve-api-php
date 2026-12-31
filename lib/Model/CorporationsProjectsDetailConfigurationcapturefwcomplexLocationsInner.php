@@ -316,7 +316,7 @@ class CorporationsProjectsDetailConfigurationcapturefwcomplexLocationsInner impl
     /**
      * Sets solar_system_id
      *
-     * @param int|null $solar_system_id Solar system's ID
+     * @param int|null $solar_system_id solar_system_id
      *
      * @return self
      */
@@ -343,7 +343,7 @@ class CorporationsProjectsDetailConfigurationcapturefwcomplexLocationsInner impl
     /**
      * Sets constellation_id
      *
-     * @param int|null $constellation_id Constellation's ID
+     * @param int|null $constellation_id constellation_id
      *
      * @return self
      */
@@ -370,7 +370,7 @@ class CorporationsProjectsDetailConfigurationcapturefwcomplexLocationsInner impl
     /**
      * Sets region_id
      *
-     * @param int|null $region_id Region's ID
+     * @param int|null $region_id region_id
      *
      * @return self
      */

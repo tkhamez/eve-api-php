@@ -315,7 +315,7 @@ class CharactersStructuresMercenaryDensDetailEvolution implements ModelInterface
     /**
      * Sets anarchy
      *
-     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailEvolutionanarchy $anarchy Mercenary Den's anarchy
+     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailEvolutionanarchy $anarchy anarchy
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class CharactersStructuresMercenaryDensDetailEvolution implements ModelInterface
     /**
      * Sets development
      *
-     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailEvolutiondevelopment $development Mercenary Den's development
+     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailEvolutiondevelopment $development development
      *
      * @return self
      */

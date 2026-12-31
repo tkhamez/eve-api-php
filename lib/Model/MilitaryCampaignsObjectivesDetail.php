@@ -416,7 +416,7 @@ class MilitaryCampaignsObjectivesDetail implements ModelInterface, ArrayAccess, 
     /**
      * Sets id
      *
-     * @param string $id Objective's ID
+     * @param string $id id
      *
      * @return self
      */
@@ -470,7 +470,7 @@ class MilitaryCampaignsObjectivesDetail implements ModelInterface, ArrayAccess, 
     /**
      * Sets participants
      *
-     * @param \Tkhamez\Eve\API\Model\MilitaryCampaignsObjectivesDetailParticipants $participants Objective's participants
+     * @param \Tkhamez\Eve\API\Model\MilitaryCampaignsObjectivesDetailParticipants $participants participants
      *
      * @return self
      */

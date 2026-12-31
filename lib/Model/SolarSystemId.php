@@ -302,7 +302,7 @@ class SolarSystemId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets solar_system_id
      *
-     * @param int|null $solar_system_id Solar system's ID
+     * @param int|null $solar_system_id solar_system_id
      *
      * @return self
      */

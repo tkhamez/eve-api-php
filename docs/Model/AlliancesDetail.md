@@ -4,11 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**creator_corporation_id** | **int** | Alliance&#39;s creator corporation ID |
-**creator_id** | **int** | Alliance&#39;s creator ID |
+**creator_corporation_id** | **int** |  |
+**creator_id** | **int** |  |
 **date_founded** | **\DateTime** | Alliance&#39;s founding date |
-**executor_corporation_id** | **int** | Alliance&#39;s executor corporation ID | [optional]
-**faction_id** | **int** | Alliance&#39;s faction ID | [optional]
+**executor_corporation_id** | **int** |  | [optional]
+**faction_id** | **int** |  | [optional]
 **name** | **string** | Alliance&#39;s name |
 **ticker** | **string** | Alliance&#39;s ticker |
 

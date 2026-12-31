@@ -302,7 +302,7 @@ class Nanocoating implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets nanocoating
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrSlotnanocoating|null $nanocoating Nanocoating configuration
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrSlotnanocoating|null $nanocoating nanocoating
      *
      * @return self
      */

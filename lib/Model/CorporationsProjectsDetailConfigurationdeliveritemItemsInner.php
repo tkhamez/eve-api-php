@@ -309,7 +309,7 @@ class CorporationsProjectsDetailConfigurationdeliveritemItemsInner implements Mo
     /**
      * Sets type_id
      *
-     * @param int|null $type_id Ship's type ID
+     * @param int|null $type_id type_id
      *
      * @return self
      */
@@ -336,7 +336,7 @@ class CorporationsProjectsDetailConfigurationdeliveritemItemsInner implements Mo
     /**
      * Sets group_id
      *
-     * @param int|null $group_id Item's group ID
+     * @param int|null $group_id group_id
      *
      * @return self
      */

@@ -302,7 +302,7 @@ class RemoteBoostShield implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets remote_boost_shield
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationremoteboostshield|null $remote_boost_shield Remote boost shield
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationremoteboostshield|null $remote_boost_shield remote_boost_shield
      *
      * @return self
      */

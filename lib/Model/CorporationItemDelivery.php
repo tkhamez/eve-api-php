@@ -302,7 +302,7 @@ class CorporationItemDelivery implements ModelInterface, ArrayAccess, \JsonSeria
     /**
      * Sets corporation_item_delivery
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametercorporationitemdelivery|null $corporation_item_delivery Parameter for delivering items to a corporation
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametercorporationitemdelivery|null $corporation_item_delivery corporation_item_delivery
      *
      * @return self
      */

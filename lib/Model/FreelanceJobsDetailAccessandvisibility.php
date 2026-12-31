@@ -373,7 +373,7 @@ class FreelanceJobsDetailAccessandvisibility implements ModelInterface, ArrayAcc
     /**
      * Sets restrictions
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailRestrictions|null $restrictions Restrictions on who can participate
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailRestrictions|null $restrictions restrictions
      *
      * @return self
      */

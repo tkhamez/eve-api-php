@@ -352,7 +352,7 @@ class CosmeticsSkinrPatternconfiguration implements ModelInterface, ArrayAccess,
     /**
      * Sets projection
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrPatternprojection $projection How the pattern is mapped onto the ship hull
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrPatternprojection $projection projection
      *
      * @return self
      */
@@ -379,7 +379,7 @@ class CosmeticsSkinrPatternconfiguration implements ModelInterface, ArrayAccess,
     /**
      * Sets transform
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrPatterntransform $transform Transformation applied to the pattern
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrPatterntransform $transform transform
      *
      * @return self
      */

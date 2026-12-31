@@ -41,8 +41,8 @@ $apiInstance = new Tkhamez\Eve\API\Api\StructuresApi(
     new GuzzleHttp\Client(),
     $config
 );
-$mercenary_den_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the Mercenary Den
-$character_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the character
+$mercenary_den_id = 56; // int | The ID of the Mercenary Den
+$character_id = 56; // int | The ID of the character
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
 $x_compatibility_date = '2026-11-19'; // string | The compatibility date for the request.
@@ -61,8 +61,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **mercenary_den_id** | [**Int**](../Model/.md)| The ID of the Mercenary Den | |
-| **character_id** | [**Int**](../Model/.md)| The ID of the character | |
+| **mercenary_den_id** | **int**| The ID of the Mercenary Den | |
+| **character_id** | **int**| The ID of the character | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |
@@ -113,7 +113,7 @@ $apiInstance = new Tkhamez\Eve\API\Api\StructuresApi(
     new GuzzleHttp\Client(),
     $config
 );
-$character_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the character
+$character_id = 56; // int | The ID of the character
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
 $x_compatibility_date = '2026-11-19'; // string | The compatibility date for the request.
@@ -132,7 +132,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **character_id** | [**Int**](../Model/.md)| The ID of the character | |
+| **character_id** | **int**| The ID of the character | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |
@@ -183,8 +183,8 @@ $apiInstance = new Tkhamez\Eve\API\Api\StructuresApi(
     new GuzzleHttp\Client(),
     $config
 );
-$skyhook_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the Skyhook
-$corporation_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the corporation
+$skyhook_id = 56; // int | The ID of the Skyhook
+$corporation_id = 56; // int | The ID of the corporation
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
 $x_compatibility_date = '2026-11-19'; // string | The compatibility date for the request.
@@ -203,8 +203,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **skyhook_id** | [**Int**](../Model/.md)| The ID of the Skyhook | |
-| **corporation_id** | [**Int**](../Model/.md)| The ID of the corporation | |
+| **skyhook_id** | **int**| The ID of the Skyhook | |
+| **corporation_id** | **int**| The ID of the corporation | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |
@@ -255,7 +255,7 @@ $apiInstance = new Tkhamez\Eve\API\Api\StructuresApi(
     new GuzzleHttp\Client(),
     $config
 );
-$corporation_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the corporation
+$corporation_id = 56; // int | The ID of the corporation
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
 $x_compatibility_date = '2026-11-19'; // string | The compatibility date for the request.
@@ -274,7 +274,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **corporation_id** | [**Int**](../Model/.md)| The ID of the corporation | |
+| **corporation_id** | **int**| The ID of the corporation | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |
@@ -325,8 +325,8 @@ $apiInstance = new Tkhamez\Eve\API\Api\StructuresApi(
     new GuzzleHttp\Client(),
     $config
 );
-$sovereignty_hub_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the Sovereignty Hub
-$corporation_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the corporation
+$sovereignty_hub_id = 56; // int | The ID of the Sovereignty Hub
+$corporation_id = 56; // int | The ID of the corporation
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
 $x_compatibility_date = '2026-11-19'; // string | The compatibility date for the request.
@@ -345,8 +345,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sovereignty_hub_id** | [**Int**](../Model/.md)| The ID of the Sovereignty Hub | |
-| **corporation_id** | [**Int**](../Model/.md)| The ID of the corporation | |
+| **sovereignty_hub_id** | **int**| The ID of the Sovereignty Hub | |
+| **corporation_id** | **int**| The ID of the corporation | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |
@@ -397,7 +397,7 @@ $apiInstance = new Tkhamez\Eve\API\Api\StructuresApi(
     new GuzzleHttp\Client(),
     $config
 );
-$corporation_id = new \Tkhamez\Eve\API\Model\Int(); // Int | The ID of the corporation
+$corporation_id = 56; // int | The ID of the corporation
 $accept_language = 'en'; // string | The language to use for the response.
 $if_none_match = 'if_none_match_example'; // string | The ETag of the previous request. A 304 will be returned if this matches the current ETag.
 $x_compatibility_date = '2026-11-19'; // string | The compatibility date for the request.
@@ -416,7 +416,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **corporation_id** | [**Int**](../Model/.md)| The ID of the corporation | |
+| **corporation_id** | **int**| The ID of the corporation | |
 | **accept_language** | **string**| The language to use for the response. | [optional] [default to &#39;en&#39;] |
 | **if_none_match** | **string**| The ETag of the previous request. A 304 will be returned if this matches the current ETag. | [optional] |
 | **x_compatibility_date** | **string**| The compatibility date for the request. | [optional] [default to &#39;2026-11-19&#39;] |

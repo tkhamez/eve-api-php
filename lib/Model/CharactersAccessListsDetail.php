@@ -362,7 +362,7 @@ class CharactersAccessListsDetail implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets id
      *
-     * @param int $id The Access List's ID
+     * @param int $id id
      *
      * @return self
      */
@@ -389,7 +389,7 @@ class CharactersAccessListsDetail implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets membership
      *
-     * @param \Tkhamez\Eve\API\Model\CharactersAccessListsDetailMembership $membership The Access List's membership
+     * @param \Tkhamez\Eve\API\Model\CharactersAccessListsDetailMembership $membership membership
      *
      * @return self
      */

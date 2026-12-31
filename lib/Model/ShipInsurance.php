@@ -302,7 +302,7 @@ class ShipInsurance implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets ship_insurance
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationshipinsurance|null $ship_insurance Ship insurance
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationshipinsurance|null $ship_insurance ship_insurance
      *
      * @return self
      */

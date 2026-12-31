@@ -302,7 +302,7 @@ class GroupId1 implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets group_id
      *
-     * @param int|null $group_id Item's group ID
+     * @param int|null $group_id group_id
      *
      * @return self
      */

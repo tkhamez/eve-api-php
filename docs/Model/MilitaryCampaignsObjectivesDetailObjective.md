@@ -5,9 +5,9 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **finished** | **\DateTime** | Moment the objective transitioned to a non-active state | [optional]
-**id** | **string** | Objective&#39;s ID |
+**id** | **string** |  |
 **last_modified** | **\DateTime** | Objective&#39;s last modified |
-**participants** | [**\Tkhamez\Eve\API\Model\MilitaryCampaignsObjectivesDetailParticipants**](MilitaryCampaignsObjectivesDetailParticipants.md) | Objective&#39;s participants |
+**participants** | [**\Tkhamez\Eve\API\Model\MilitaryCampaignsObjectivesDetailParticipants**](MilitaryCampaignsObjectivesDetailParticipants.md) |  |
 **progress** | **int** | Objective&#39;s progress |
 **started** | **\DateTime** | Moment the objective started | [optional]
 **state** | **string** | Objective&#39;s state |

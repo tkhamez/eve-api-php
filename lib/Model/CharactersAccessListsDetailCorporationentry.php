@@ -378,7 +378,7 @@ class CharactersAccessListsDetailCorporationentry implements ModelInterface, Arr
     /**
      * Sets corporation_id
      *
-     * @param int $corporation_id Corporation's ID
+     * @param int $corporation_id corporation_id
      *
      * @return self
      */

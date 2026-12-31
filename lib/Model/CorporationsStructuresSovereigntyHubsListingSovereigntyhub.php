@@ -315,7 +315,7 @@ class CorporationsStructuresSovereigntyHubsListingSovereigntyhub implements Mode
     /**
      * Sets id
      *
-     * @param int $id Sovereignty Hub's ID
+     * @param int $id id
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class CorporationsStructuresSovereigntyHubsListingSovereigntyhub implements Mode
     /**
      * Sets solar_system_id
      *
-     * @param int $solar_system_id Sovereignty Hub's location
+     * @param int $solar_system_id solar_system_id
      *
      * @return self
      */

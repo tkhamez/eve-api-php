@@ -302,7 +302,7 @@ class ConstellationId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets constellation_id
      *
-     * @param int|null $constellation_id Constellation's ID
+     * @param int|null $constellation_id constellation_id
      *
      * @return self
      */

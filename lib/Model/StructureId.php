@@ -302,7 +302,7 @@ class StructureId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets structure_id
      *
-     * @param int|null $structure_id Structure's ID
+     * @param int|null $structure_id structure_id
      *
      * @return self
      */

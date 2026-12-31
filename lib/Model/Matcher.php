@@ -302,7 +302,7 @@ class Matcher implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets matcher
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametermatcher|null $matcher Parameter that matches a type
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametermatcher|null $matcher matcher
      *
      * @return self
      */

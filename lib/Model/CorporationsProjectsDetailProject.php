@@ -386,7 +386,7 @@ class CorporationsProjectsDetailProject implements ModelInterface, ArrayAccess, 
     /**
      * Sets id
      *
-     * @param string $id Project's ID
+     * @param string $id id
      *
      * @return self
      */
@@ -467,7 +467,7 @@ class CorporationsProjectsDetailProject implements ModelInterface, ArrayAccess, 
     /**
      * Sets progress
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailProgress $progress Project's progress
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailProgress $progress progress
      *
      * @return self
      */
@@ -494,7 +494,7 @@ class CorporationsProjectsDetailProject implements ModelInterface, ArrayAccess, 
     /**
      * Sets reward
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailReward|null $reward Project's reward
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailReward|null $reward reward
      *
      * @return self
      */

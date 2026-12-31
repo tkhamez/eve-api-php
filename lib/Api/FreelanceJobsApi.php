@@ -145,7 +145,7 @@ class FreelanceJobsApi
      *
      * List character freelance jobs
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -168,7 +168,7 @@ class FreelanceJobsApi
      *
      * List character freelance jobs
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -273,7 +273,7 @@ class FreelanceJobsApi
      *
      * List character freelance jobs
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -299,7 +299,7 @@ class FreelanceJobsApi
      *
      * List character freelance jobs
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -362,7 +362,7 @@ class FreelanceJobsApi
     /**
      * Create request for operation 'getCharactersFreelanceJobsListing'
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -496,7 +496,7 @@ class FreelanceJobsApi
      *
      * Get character freelance job participation
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $job_id The ID of the freelance job (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -520,7 +520,7 @@ class FreelanceJobsApi
      *
      * Get character freelance job participation
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $job_id The ID of the freelance job (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -626,7 +626,7 @@ class FreelanceJobsApi
      *
      * Get character freelance job participation
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $job_id The ID of the freelance job (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -653,7 +653,7 @@ class FreelanceJobsApi
      *
      * Get character freelance job participation
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $job_id The ID of the freelance job (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -717,7 +717,7 @@ class FreelanceJobsApi
     /**
      * Create request for operation 'getCharactersFreelanceJobsParticipation'
      *
-     * @param  Int $character_id The ID of the character (required)
+     * @param  int $character_id The ID of the character (required)
      * @param  string $job_id The ID of the freelance job (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
@@ -867,7 +867,7 @@ class FreelanceJobsApi
      *
      * List corporation freelance jobs
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -893,7 +893,7 @@ class FreelanceJobsApi
      *
      * List corporation freelance jobs
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1001,7 +1001,7 @@ class FreelanceJobsApi
      *
      * List corporation freelance jobs
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1030,7 +1030,7 @@ class FreelanceJobsApi
      *
      * List corporation freelance jobs
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1096,7 +1096,7 @@ class FreelanceJobsApi
     /**
      * Create request for operation 'getCorporationsFreelanceJobsListing'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
@@ -1269,7 +1269,7 @@ class FreelanceJobsApi
      *
      * List participants of a freelance job
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $job_id The ID of the job (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -1296,7 +1296,7 @@ class FreelanceJobsApi
      *
      * List participants of a freelance job
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $job_id The ID of the job (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -1405,7 +1405,7 @@ class FreelanceJobsApi
      *
      * List participants of a freelance job
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $job_id The ID of the job (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -1435,7 +1435,7 @@ class FreelanceJobsApi
      *
      * List participants of a freelance job
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $job_id The ID of the job (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -1502,7 +1502,7 @@ class FreelanceJobsApi
     /**
      * Create request for operation 'getCorporationsFreelanceJobsParticipants'
      *
-     * @param  Int $corporation_id The ID of the corporation (required)
+     * @param  int $corporation_id The ID of the corporation (required)
      * @param  string $job_id The ID of the job (required)
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
@@ -2041,7 +2041,7 @@ class FreelanceJobsApi
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
-     * @param  Int|null $corporation_id Filter on corporation ID (optional)
+     * @param  int|null $corporation_id Filter on corporation ID (optional)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -2067,7 +2067,7 @@ class FreelanceJobsApi
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
-     * @param  Int|null $corporation_id Filter on corporation ID (optional)
+     * @param  int|null $corporation_id Filter on corporation ID (optional)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -2175,7 +2175,7 @@ class FreelanceJobsApi
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
-     * @param  Int|null $corporation_id Filter on corporation ID (optional)
+     * @param  int|null $corporation_id Filter on corporation ID (optional)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -2204,7 +2204,7 @@ class FreelanceJobsApi
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
-     * @param  Int|null $corporation_id Filter on corporation ID (optional)
+     * @param  int|null $corporation_id Filter on corporation ID (optional)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -2270,7 +2270,7 @@ class FreelanceJobsApi
      * @param  string|null $after Return records from after this cursor (mutual exclusive with &#39;before&#39;). &#39;0&#39; to start from the beginning. (optional)
      * @param  string|null $before Return records from before this cursor (mutual exclusive with &#39;after&#39;). &#39;0&#39; to start from the end. (optional)
      * @param  int|null $limit The amount of records to retrieve per request. (optional, default to 10)
-     * @param  Int|null $corporation_id Filter on corporation ID (optional)
+     * @param  int|null $corporation_id Filter on corporation ID (optional)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')

@@ -392,7 +392,7 @@ class CharactersStructuresMercenaryDensDetail implements ModelInterface, ArrayAc
     /**
      * Sets evolution
      *
-     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailEvolution $evolution Mercenary Den's evolution
+     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailEvolution $evolution evolution
      *
      * @return self
      */
@@ -419,7 +419,7 @@ class CharactersStructuresMercenaryDensDetail implements ModelInterface, ArrayAc
     /**
      * Sets id
      *
-     * @param int $id Mercenary Den's ID
+     * @param int $id id
      *
      * @return self
      */
@@ -446,7 +446,7 @@ class CharactersStructuresMercenaryDensDetail implements ModelInterface, ArrayAc
     /**
      * Sets infomorphs
      *
-     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailInfomorphs $infomorphs Mercenary Den's infomorphs
+     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailInfomorphs $infomorphs infomorphs
      *
      * @return self
      */
@@ -473,7 +473,7 @@ class CharactersStructuresMercenaryDensDetail implements ModelInterface, ArrayAc
     /**
      * Sets reinforcement_timer
      *
-     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailReinforcementtimer|null $reinforcement_timer Mercenary Den's reinforcement timer (if the structure is reinforced)
+     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailReinforcementtimer|null $reinforcement_timer reinforcement_timer
      *
      * @return self
      */
@@ -500,7 +500,7 @@ class CharactersStructuresMercenaryDensDetail implements ModelInterface, ArrayAc
     /**
      * Sets skyhook
      *
-     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailSkyhook $skyhook Skyhook the Mercenary Den is attached to
+     * @param \Tkhamez\Eve\API\Model\CharactersStructuresMercenaryDensDetailSkyhook $skyhook skyhook
      *
      * @return self
      */
@@ -558,7 +558,7 @@ class CharactersStructuresMercenaryDensDetail implements ModelInterface, ArrayAc
     /**
      * Sets type_id
      *
-     * @param int $type_id Mercenary Den's type ID
+     * @param int $type_id type_id
      *
      * @return self
      */

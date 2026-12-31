@@ -315,7 +315,7 @@ class CharactersMercenaryTacticalOperationsListingOperation implements ModelInte
     /**
      * Sets id
      *
-     * @param string $id Operation's ID
+     * @param string $id id
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class CharactersMercenaryTacticalOperationsListingOperation implements ModelInte
     /**
      * Sets mercenary_den_id
      *
-     * @param int $mercenary_den_id ID of Mercenary Den offering this operation
+     * @param int $mercenary_den_id mercenary_den_id
      *
      * @return self
      */

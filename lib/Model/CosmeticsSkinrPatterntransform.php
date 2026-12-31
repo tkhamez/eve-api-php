@@ -325,7 +325,7 @@ class CosmeticsSkinrPatterntransform implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets position
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrVector3 $position Translation applied to the pattern
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrVector3 $position position
      *
      * @return self
      */
@@ -352,7 +352,7 @@ class CosmeticsSkinrPatterntransform implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets rotation
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrVector4 $rotation Rotation applied to the pattern
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrVector4 $rotation rotation
      *
      * @return self
      */
@@ -379,7 +379,7 @@ class CosmeticsSkinrPatterntransform implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets scaling
      *
-     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrVector3 $scaling Scaling applied to the pattern
+     * @param \Tkhamez\Eve\API\Model\CosmeticsSkinrVector3 $scaling scaling
      *
      * @return self
      */

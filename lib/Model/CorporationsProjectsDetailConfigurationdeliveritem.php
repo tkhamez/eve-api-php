@@ -370,7 +370,7 @@ class CorporationsProjectsDetailConfigurationdeliveritem implements ModelInterfa
     /**
      * Sets office_id
      *
-     * @param int|null $office_id Office to deliver to
+     * @param int|null $office_id office_id
      *
      * @return self
      */

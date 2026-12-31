@@ -302,7 +302,7 @@ class Unknown implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets unknown
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationunknown|null $unknown Unknown
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationunknown|null $unknown unknown
      *
      * @return self
      */

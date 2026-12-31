@@ -378,7 +378,7 @@ class CharactersAccessListsDetailAllianceentry implements ModelInterface, ArrayA
     /**
      * Sets alliance_id
      *
-     * @param int $alliance_id Alliance's ID
+     * @param int $alliance_id alliance_id
      *
      * @return self
      */

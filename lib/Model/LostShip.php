@@ -302,7 +302,7 @@ class LostShip implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets lost_ship
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationlostship|null $lost_ship Lost ship
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationlostship|null $lost_ship lost_ship
      *
      * @return self
      */

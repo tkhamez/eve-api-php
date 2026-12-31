@@ -302,7 +302,7 @@ class Manual implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets manual
      *
-     * @param object|null $manual Manual contribution
+     * @param object|null $manual manual
      *
      * @return self
      */

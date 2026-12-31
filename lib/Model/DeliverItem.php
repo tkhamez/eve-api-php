@@ -302,7 +302,7 @@ class DeliverItem implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets deliver_item
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdeliveritem|null $deliver_item Deliver item
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdeliveritem|null $deliver_item deliver_item
      *
      * @return self
      */

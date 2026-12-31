@@ -315,7 +315,7 @@ class FreelanceJobsDetailParametercorporationitemdelivery implements ModelInterf
     /**
      * Sets corporation_office_location
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametermatcher $corporation_office_location Location for delivery
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametermatcher $corporation_office_location corporation_office_location
      *
      * @return self
      */
@@ -342,7 +342,7 @@ class FreelanceJobsDetailParametercorporationitemdelivery implements ModelInterf
     /**
      * Sets item_type
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametermatcher $item_type Item(s) to be delivered
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailParametermatcher $item_type item_type
      *
      * @return self
      */

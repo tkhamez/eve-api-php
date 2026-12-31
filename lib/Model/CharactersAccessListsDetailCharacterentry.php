@@ -378,7 +378,7 @@ class CharactersAccessListsDetailCharacterentry implements ModelInterface, Array
     /**
      * Sets character_id
      *
-     * @param int $character_id Character's ID
+     * @param int $character_id character_id
      *
      * @return self
      */

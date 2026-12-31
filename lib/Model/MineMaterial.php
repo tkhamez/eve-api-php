@@ -302,7 +302,7 @@ class MineMaterial implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets mine_material
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationminematerial|null $mine_material Mine material
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationminematerial|null $mine_material mine_material
      *
      * @return self
      */

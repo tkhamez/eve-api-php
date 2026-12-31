@@ -302,7 +302,7 @@ class Export1 implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets export
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportstateexport|null $export Workforce is being exported
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSovereigntyHubsDetailTransportstateexport|null $export export
      *
      * @return self
      */

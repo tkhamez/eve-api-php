@@ -302,7 +302,7 @@ class RegionId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets region_id
      *
-     * @param int|null $region_id Region's ID
+     * @param int|null $region_id region_id
      *
      * @return self
      */

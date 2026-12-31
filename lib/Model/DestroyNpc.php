@@ -302,7 +302,7 @@ class DestroyNpc implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets destroy_npc
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdestroynpc|null $destroy_npc Destroy NPC
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationdestroynpc|null $destroy_npc destroy_npc
      *
      * @return self
      */

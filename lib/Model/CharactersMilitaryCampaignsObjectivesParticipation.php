@@ -345,7 +345,7 @@ class CharactersMilitaryCampaignsObjectivesParticipation implements ModelInterfa
     /**
      * Sets campaign_id
      *
-     * @param string $campaign_id Campaign's ID
+     * @param string $campaign_id campaign_id
      *
      * @return self
      */
@@ -399,7 +399,7 @@ class CharactersMilitaryCampaignsObjectivesParticipation implements ModelInterfa
     /**
      * Sets id
      *
-     * @param string $id Objective's ID
+     * @param string $id id
      *
      * @return self
      */

@@ -319,7 +319,7 @@ class CharactersLocation implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets solar_system_id
      *
-     * @param int $solar_system_id Solar system the character is in
+     * @param int $solar_system_id solar_system_id
      *
      * @return self
      */
@@ -346,7 +346,7 @@ class CharactersLocation implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets station_id
      *
-     * @param int|null $station_id Station the character is docked in
+     * @param int|null $station_id station_id
      *
      * @return self
      */
@@ -373,7 +373,7 @@ class CharactersLocation implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets structure_id
      *
-     * @param int|null $structure_id Structure the character is docked in
+     * @param int|null $structure_id structure_id
      *
      * @return self
      */

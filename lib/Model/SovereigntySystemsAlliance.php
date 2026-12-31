@@ -355,7 +355,7 @@ class SovereigntySystemsAlliance implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets alliance_id
      *
-     * @param int $alliance_id Alliance that claimed this solar system
+     * @param int $alliance_id alliance_id
      *
      * @return self
      */
@@ -409,7 +409,7 @@ class SovereigntySystemsAlliance implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets corporation_id
      *
-     * @param int $corporation_id Corporation that claimed this solar system
+     * @param int $corporation_id corporation_id
      *
      * @return self
      */
@@ -436,7 +436,7 @@ class SovereigntySystemsAlliance implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets development
      *
-     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsDevelopment $development Solar system's development
+     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsDevelopment $development development
      *
      * @return self
      */
@@ -490,7 +490,7 @@ class SovereigntySystemsAlliance implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets sovereignty_hub
      *
-     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsSovereigntyhub $sovereignty_hub Sovereignty Hub holding the claim
+     * @param \Tkhamez\Eve\API\Model\SovereigntySystemsSovereigntyhub $sovereignty_hub sovereignty_hub
      *
      * @return self
      */

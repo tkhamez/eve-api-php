@@ -302,7 +302,7 @@ class RemoteRepairArmor implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets remote_repair_armor
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationremoterepairarmor|null $remote_repair_armor Remote repair armor
+     * @param \Tkhamez\Eve\API\Model\CorporationsProjectsDetailConfigurationremoterepairarmor|null $remote_repair_armor remote_repair_armor
      *
      * @return self
      */

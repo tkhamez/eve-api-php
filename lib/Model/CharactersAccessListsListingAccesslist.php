@@ -305,7 +305,7 @@ class CharactersAccessListsListingAccesslist implements ModelInterface, ArrayAcc
     /**
      * Sets id
      *
-     * @param int $id Access List's ID
+     * @param int $id id
      *
      * @return self
      */

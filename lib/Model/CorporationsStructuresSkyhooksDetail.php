@@ -424,7 +424,7 @@ class CorporationsStructuresSkyhooksDetail implements ModelInterface, ArrayAcces
     /**
      * Sets id
      *
-     * @param int $id Skyhook's ID
+     * @param int $id id
      *
      * @return self
      */
@@ -478,7 +478,7 @@ class CorporationsStructuresSkyhooksDetail implements ModelInterface, ArrayAcces
     /**
      * Sets planet_id
      *
-     * @param int $planet_id ID of the planet the Skyhook is anchored on
+     * @param int $planet_id planet_id
      *
      * @return self
      */
@@ -532,7 +532,7 @@ class CorporationsStructuresSkyhooksDetail implements ModelInterface, ArrayAcces
     /**
      * Sets reinforcement_timer
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSkyhooksDetailReinforcementtimer|null $reinforcement_timer Skyhook's reinforcement timer (if the structure is reinforced)
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSkyhooksDetailReinforcementtimer|null $reinforcement_timer reinforcement_timer
      *
      * @return self
      */
@@ -590,7 +590,7 @@ class CorporationsStructuresSkyhooksDetail implements ModelInterface, ArrayAcces
     /**
      * Sets theft_vulnerability
      *
-     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSkyhooksDetailTheftvulnerability|null $theft_vulnerability Skyhook's theft vulnerability
+     * @param \Tkhamez\Eve\API\Model\CorporationsStructuresSkyhooksDetailTheftvulnerability|null $theft_vulnerability theft_vulnerability
      *
      * @return self
      */

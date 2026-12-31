@@ -325,7 +325,7 @@ class SkyhooksRaidableVulnerableskyhook implements ModelInterface, ArrayAccess, 
     /**
      * Sets planet_id
      *
-     * @param int $planet_id ID of the planet the Skyhook is anchored on
+     * @param int $planet_id planet_id
      *
      * @return self
      */
@@ -352,7 +352,7 @@ class SkyhooksRaidableVulnerableskyhook implements ModelInterface, ArrayAccess, 
     /**
      * Sets solar_system_id
      *
-     * @param int $solar_system_id ID of the solar system the Skyhook is anchored on
+     * @param int $solar_system_id solar_system_id
      *
      * @return self
      */
@@ -379,7 +379,7 @@ class SkyhooksRaidableVulnerableskyhook implements ModelInterface, ArrayAccess, 
     /**
      * Sets theft_vulnerability
      *
-     * @param \Tkhamez\Eve\API\Model\SkyhooksRaidableTheftvulnerability $theft_vulnerability Skyhook's theft vulnerability
+     * @param \Tkhamez\Eve\API\Model\SkyhooksRaidableTheftvulnerability $theft_vulnerability theft_vulnerability
      *
      * @return self
      */

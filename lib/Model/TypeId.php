@@ -302,7 +302,7 @@ class TypeId implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets type_id
      *
-     * @param int|null $type_id Ship's type ID
+     * @param int|null $type_id type_id
      *
      * @return self
      */

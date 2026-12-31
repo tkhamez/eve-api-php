@@ -423,7 +423,7 @@ class FreelanceJobsDetail implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets access_and_visibility
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailAccessandvisibility $access_and_visibility Job's access and visibility
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailAccessandvisibility $access_and_visibility access_and_visibility
      *
      * @return self
      */
@@ -450,7 +450,7 @@ class FreelanceJobsDetail implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets configuration
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailConfiguration $configuration Job's configuration
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailConfiguration $configuration configuration
      *
      * @return self
      */
@@ -477,7 +477,7 @@ class FreelanceJobsDetail implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets contribution
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailContribution|null $contribution Job's contribution settings
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailContribution|null $contribution contribution
      *
      * @return self
      */
@@ -504,7 +504,7 @@ class FreelanceJobsDetail implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets details
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailDetails $details Job's details
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailDetails $details details
      *
      * @return self
      */
@@ -531,7 +531,7 @@ class FreelanceJobsDetail implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets id
      *
-     * @param string $id Job's ID
+     * @param string $id id
      *
      * @return self
      */
@@ -612,7 +612,7 @@ class FreelanceJobsDetail implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets progress
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailProgress $progress Job's progress
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailProgress $progress progress
      *
      * @return self
      */
@@ -639,7 +639,7 @@ class FreelanceJobsDetail implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets reward
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailReward|null $reward Job's reward
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailReward|null $reward reward
      *
      * @return self
      */

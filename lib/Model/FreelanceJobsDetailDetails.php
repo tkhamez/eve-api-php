@@ -439,7 +439,7 @@ class FreelanceJobsDetailDetails implements ModelInterface, ArrayAccess, \JsonSe
     /**
      * Sets creator
      *
-     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailCreator $creator Creator
+     * @param \Tkhamez\Eve\API\Model\FreelanceJobsDetailCreator $creator creator
      *
      * @return self
      */

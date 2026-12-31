@@ -136,7 +136,7 @@ class CosmeticsApi
      *
      * List a character&#39;s owned SKINR licenses
      *
-     * @param  Int $character_id The ID of the character whose SKINR licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -159,7 +159,7 @@ class CosmeticsApi
      *
      * List a character&#39;s owned SKINR licenses
      *
-     * @param  Int $character_id The ID of the character whose SKINR licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -264,7 +264,7 @@ class CosmeticsApi
      *
      * List a character&#39;s owned SKINR licenses
      *
-     * @param  Int $character_id The ID of the character whose SKINR licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -290,7 +290,7 @@ class CosmeticsApi
      *
      * List a character&#39;s owned SKINR licenses
      *
-     * @param  Int $character_id The ID of the character whose SKINR licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -353,7 +353,7 @@ class CosmeticsApi
     /**
      * Create request for operation 'getCharactersCosmeticsSkinr'
      *
-     * @param  Int $character_id The ID of the character whose SKINR licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -487,7 +487,7 @@ class CosmeticsApi
      *
      * List a character&#39;s owned SKINR component licenses
      *
-     * @param  Int $character_id The ID of the character whose SKINR component licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR component licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -510,7 +510,7 @@ class CosmeticsApi
      *
      * List a character&#39;s owned SKINR component licenses
      *
-     * @param  Int $character_id The ID of the character whose SKINR component licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR component licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -615,7 +615,7 @@ class CosmeticsApi
      *
      * List a character&#39;s owned SKINR component licenses
      *
-     * @param  Int $character_id The ID of the character whose SKINR component licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR component licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -641,7 +641,7 @@ class CosmeticsApi
      *
      * List a character&#39;s owned SKINR component licenses
      *
-     * @param  Int $character_id The ID of the character whose SKINR component licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR component licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')
@@ -704,7 +704,7 @@ class CosmeticsApi
     /**
      * Create request for operation 'getCharactersCosmeticsSkinrComponents'
      *
-     * @param  Int $character_id The ID of the character whose SKINR component licenses to return (required)
+     * @param  int $character_id The ID of the character whose SKINR component licenses to return (required)
      * @param  string|null $accept_language The language to use for the response. (optional, default to 'en')
      * @param  string|null $if_none_match The ETag of the previous request. A 304 will be returned if this matches the current ETag. (optional)
      * @param  string|null $x_compatibility_date The compatibility date for the request. (optional, default to '2026-11-19')

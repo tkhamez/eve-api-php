@@ -324,7 +324,7 @@ class CharactersParagonHubSkinrItemTarget implements ModelInterface, ArrayAccess
     /**
      * Sets character_id
      *
-     * @param int|null $character_id Character the listing is visible to
+     * @param int|null $character_id character_id
      *
      * @return self
      */
@@ -351,7 +351,7 @@ class CharactersParagonHubSkinrItemTarget implements ModelInterface, ArrayAccess
     /**
      * Sets corporation_id
      *
-     * @param int|null $corporation_id Corporation the listing is visible to
+     * @param int|null $corporation_id corporation_id
      *
      * @return self
      */
@@ -378,7 +378,7 @@ class CharactersParagonHubSkinrItemTarget implements ModelInterface, ArrayAccess
     /**
      * Sets alliance_id
      *
-     * @param int|null $alliance_id Alliance the listing is visible to
+     * @param int|null $alliance_id alliance_id
      *
      * @return self
      */
